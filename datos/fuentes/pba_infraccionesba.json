@@ -4466,6 +4466,72 @@
 "rumbo_oficial": null
 },
 {
+"lat": -34.531435,
+"lon": -58.9289593,
+"maxspeed": 100,
+"direction": null,
+"road": "RP 28",
+"source": "pba_infraccionesba",
+"notes": "sentido: Ascendente; serie: TS_CONTROL_X_1121",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
+"lat": -34.5314438,
+"lon": -58.9289177,
+"maxspeed": 100,
+"direction": null,
+"road": "RP 28",
+"source": "pba_infraccionesba",
+"notes": "sentido: Descendente; serie: TS_CONTROL_X_1122",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
+"lat": -34.65201,
+"lon": -58.94533,
+"maxspeed": 80,
+"direction": null,
+"road": "RP 24",
+"source": "pba_infraccionesba",
+"notes": "sentido: Ascendente; serie: TS_CONTROL_X_1123",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
+"lat": -34.65285,
+"lon": -58.9446,
+"maxspeed": 100,
+"direction": null,
+"road": "RP 24",
+"source": "pba_infraccionesba",
+"notes": "sentido: Descendente; serie: TS_CONTROL_X_1124",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
+"lat": -34.6943061,
+"lon": -58.9669916,
+"maxspeed": 100,
+"direction": null,
+"road": "RP 24",
+"source": "pba_infraccionesba",
+"notes": "sentido: Ascendente; serie: TS_CONTROL_X_1125",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
+"lat": -34.6943061,
+"lon": -58.9669487,
+"maxspeed": 80,
+"direction": null,
+"road": "RP 24",
+"source": "pba_infraccionesba",
+"notes": "sentido: Descendente; serie: TS_CONTROL_X_1126",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
 "lat": -35.0983289,
 "lon": -58.2774812,
 "maxspeed": 80,
@@ -6959,6 +7025,17 @@
 "road": " AV. G. GREGORIO LEMOS",
 "source": "pba_infraccionesba",
 "notes": "sentido: Ascendente; serie: NEO_0491",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
+"lat": -34.05841243,
+"lon": -59.52131732,
+"maxspeed": 60,
+"direction": null,
+"road": "RP 41",
+"source": "pba_infraccionesba",
+"notes": "sentido: Descendente; serie: NEO_0492",
 "rumbo": null,
 "rumbo_oficial": null
 },

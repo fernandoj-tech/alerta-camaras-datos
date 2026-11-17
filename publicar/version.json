@@ -1,11 +1,11 @@
 {
- "fecha": "2026-11-09",
- "revisado": "2026-11-09",
- "velocidad": 1773,
+ "fecha": "2026-11-17",
+ "revisado": "2026-11-17",
+ "velocidad": 1777,
  "semaforos": 666,
  "fuentes": {
-  "OpenStreetMap": "1630 cámaras de velocidad",
-  "Provincia": "654 equipos",
+  "OpenStreetMap": "FALLÓ, se usa la versión anterior (Overpass no respondió: HTTP Error 504: Gateway Timeout)",
+  "Provincia": "661 equipos",
   "Ciudad": "319 cámaras",
   "ANSV": "335 radares",
   "Postes kilométricos": "FALLÓ, se usa la versión anterior (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>)"
