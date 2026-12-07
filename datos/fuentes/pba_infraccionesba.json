@@ -1430,28 +1430,6 @@
 "rumbo_oficial": null
 },
 {
-"lat": -34.75341,
-"lon": -58.19065,
-"maxspeed": 130,
-"direction": null,
-"road": "Ruta Nacional 1",
-"source": "pba_infraccionesba",
-"notes": "sentido: Ascendente; serie: 215",
-"rumbo": null,
-"rumbo_oficial": null
-},
-{
-"lat": -34.75341,
-"lon": -58.19065,
-"maxspeed": 130,
-"direction": null,
-"road": "Ruta Nacional 1",
-"source": "pba_infraccionesba",
-"notes": "sentido: Descendente; serie: 216",
-"rumbo": null,
-"rumbo_oficial": null
-},
-{
 "lat": -36.07375,
 "lon": -57.820055,
 "maxspeed": 80,
@@ -2024,6 +2002,17 @@
 "rumbo_oficial": null
 },
 {
+"lat": -35.40581,
+"lon": -60.17405,
+"maxspeed": 60,
+"direction": null,
+"road": "Ruta Provincial 46",
+"source": "pba_infraccionesba",
+"notes": "sentido: Ascendente; serie: TS_CONTROL_X_0414",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
 "lat": -35.428981,
 "lon": -60.149418,
 "maxspeed": 60,
@@ -2042,6 +2031,28 @@
 "road": "ACC M LEBENSHON BAJADA CLUB DE POLO",
 "source": "pba_infraccionesba",
 "notes": "sentido: Descendente; serie: TS_CONTROL_X_0416",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
+"lat": -35.40516,
+"lon": -60.17714,
+"maxspeed": 60,
+"direction": null,
+"road": "Ruta Provincial 46",
+"source": "pba_infraccionesba",
+"notes": "sentido: Descendente; serie: TS_CONTROL_X_0417",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
+"lat": -35.41281,
+"lon": -60.0845,
+"maxspeed": 70,
+"direction": null,
+"road": "Ruta Provincial N 51",
+"source": "pba_infraccionesba",
+"notes": "sentido: Ascendente; serie: TS_CONTROL_X_0418",
 "rumbo": null,
 "rumbo_oficial": null
 },
@@ -2130,6 +2141,17 @@
 "road": "ACCESO 25 DE MAYO CRUCE ESTACION ISLAS",
 "source": "pba_infraccionesba",
 "notes": "sentido: Descendente; serie: TS_CONTROL_X_0438",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
+"lat": -35.41637,
+"lon": -60.0844,
+"maxspeed": 60,
+"direction": null,
+"road": "Ruta Provincial N 51",
+"source": "pba_infraccionesba",
+"notes": "sentido: Descendente; serie: TS_CONTROL_X_0439",
 "rumbo": null,
 "rumbo_oficial": null
 },
@@ -2431,6 +2453,17 @@
 "rumbo_oficial": null
 },
 {
+"lat": -33.921787,
+"lon": -60.568202,
+"maxspeed": 60,
+"direction": null,
+"road": "FRONDIZI",
+"source": "pba_infraccionesba",
+"notes": "sentido: Ascendente; serie: TS_CONTROL_X_1547",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
 "lat": -34.3129,
 "lon": -58.98438,
 "maxspeed": 120,
@@ -2541,6 +2574,61 @@
 "rumbo_oficial": null
 },
 {
+"lat": -35.46067,
+"lon": -60.0797,
+"maxspeed": 80,
+"direction": null,
+"road": "Ruta Provincial N 51",
+"source": "pba_infraccionesba",
+"notes": "sentido: Descendente; serie: TS_CONTROL_X_1701",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
+"lat": -36.073176,
+"lon": -57.819581,
+"maxspeed": 80,
+"direction": null,
+"road": "RUTA PROVINCIAL 2.",
+"source": "pba_infraccionesba",
+"notes": "sentido: Ascendente; serie: TS_CONTROL_X_2001",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
+"lat": -36.073329,
+"lon": -57.82018,
+"maxspeed": 80,
+"direction": null,
+"road": "RUTA PROVINCIAL 2.",
+"source": "pba_infraccionesba",
+"notes": "sentido: Ascendente; serie: TS_CONTROL_X_2002",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
+"lat": -36.073279,
+"lon": -57.819516,
+"maxspeed": 80,
+"direction": null,
+"road": "RUTA PROVINCIAL 2.",
+"source": "pba_infraccionesba",
+"notes": "sentido: Descendente; serie: TS_CONTROL_X_2003",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
+"lat": -36.073311,
+"lon": -57.819519,
+"maxspeed": 80,
+"direction": null,
+"road": "RUTA PROVINCIAL 2.",
+"source": "pba_infraccionesba",
+"notes": "sentido: Descendente; serie: TS_CONTROL_X_2004",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
 "lat": -34.17924,
 "lon": -59.0035,
 "maxspeed": 60,
@@ -2614,17 +2702,6 @@
 "road": "Av. Pte Frondizi",
 "source": "pba_infraccionesba",
 "notes": "sentido: Descendente; serie: URBAN_0011",
-"rumbo": null,
-"rumbo_oficial": null
-},
-{
-"lat": -36.980358,
-"lon": -60.285294,
-"maxspeed": null,
-"direction": null,
-"road": "Ruta Provincial 51",
-"source": "pba_infraccionesba",
-"notes": "sentido: Ascendente; serie: LUTEC_020",
 "rumbo": null,
 "rumbo_oficial": null
 },
@@ -3443,17 +3520,6 @@
 "rumbo_oficial": null
 },
 {
-"lat": -34.47599,
-"lon": -58.55802,
-"maxspeed": 40,
-"direction": null,
-"road": "Jos Ingenieros",
-"source": "pba_infraccionesba",
-"notes": "sentido: Ascendente; serie: ENFORCER_234",
-"rumbo": null,
-"rumbo_oficial": null
-},
-{
 "lat": -34.6301497,
 "lon": -58.7419563,
 "maxspeed": 110,
@@ -3916,57 +3982,13 @@
 "rumbo_oficial": null
 },
 {
-"lat": -34.56935,
-"lon": -58.65265,
+"lat": -35.45588,
+"lon": -60.08293,
 "maxspeed": 60,
 "direction": null,
-"road": "Tte. Gral. Julio Argentino Roca",
+"road": "Ruta Provincial N 51",
 "source": "pba_infraccionesba",
-"notes": "sentido: Descendente; serie: TS_CONTROL_X_0441",
-"rumbo": null,
-"rumbo_oficial": null
-},
-{
-"lat": -34.57007,
-"lon": -58.65199,
-"maxspeed": 60,
-"direction": null,
-"road": "Tte. Gral. Julio Argentino Roca",
-"source": "pba_infraccionesba",
-"notes": "sentido: Ascendente; serie: TS_CONTROL_X_0442",
-"rumbo": null,
-"rumbo_oficial": null
-},
-{
-"lat": -34.58523,
-"lon": -58.63345,
-"maxspeed": 60,
-"direction": null,
-"road": "Tte. Gral. Julio Argentino Roca",
-"source": "pba_infraccionesba",
-"notes": "sentido: Descendente; serie: TS_CONTROL_X_0443",
-"rumbo": null,
-"rumbo_oficial": null
-},
-{
-"lat": -34.58801,
-"lon": -58.67183,
-"maxspeed": 60,
-"direction": null,
-"road": "Juana Manuela Gorriti",
-"source": "pba_infraccionesba",
-"notes": "sentido: Descendente; serie: TS_CONTROL_X_0444",
-"rumbo": null,
-"rumbo_oficial": null
-},
-{
-"lat": -34.58901,
-"lon": -58.67083,
-"maxspeed": 60,
-"direction": null,
-"road": "Juana Manuela Gorriti",
-"source": "pba_infraccionesba",
-"notes": "sentido: Descendente; serie: TS_CONTROL_X_0445",
+"notes": "sentido: Ascendente; serie: TS_CONTROL_X_0440",
 "rumbo": null,
 "rumbo_oficial": null
 },
@@ -4418,6 +4440,50 @@
 "road": "Ruta Provincial 11",
 "source": "pba_infraccionesba",
 "notes": "sentido: Descendente; serie: TS_CONTROL_X_1032",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
+"lat": -35.64796539,
+"lon": -57.31771987,
+"maxspeed": 110,
+"direction": null,
+"road": "RUTA PROVINCIAL 11",
+"source": "pba_infraccionesba",
+"notes": "sentido: Ascendente; serie: TS_CONTROL_X_1033",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
+"lat": -35.6480708,
+"lon": -57.3178015,
+"maxspeed": 110,
+"direction": null,
+"road": "RUTA PROVINCIAL 11",
+"source": "pba_infraccionesba",
+"notes": "sentido: Descendente; serie: TS_CONTROL_X_1034",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
+"lat": -35.70317687,
+"lon": -57.35330373,
+"maxspeed": 80,
+"direction": null,
+"road": "RUTA PROVINCIAL 11",
+"source": "pba_infraccionesba",
+"notes": "sentido: Ascendente; serie: TS_CONTROL_X_1035",
+"rumbo": null,
+"rumbo_oficial": null
+},
+{
+"lat": -35.70334489,
+"lon": -57.35339409,
+"maxspeed": 80,
+"direction": null,
+"road": "RUTA PROVINCIAL 11",
+"source": "pba_infraccionesba",
+"notes": "sentido: Descendente; serie: TS_CONTROL_X_1036",
 "rumbo": null,
 "rumbo_oficial": null
 },
@@ -6138,17 +6204,6 @@
 "rumbo_oficial": null
 },
 {
-"lat": -34.48423,
-"lon": -58.53204,
-"maxspeed": 60,
-"direction": null,
-"road": "AV. Marquez",
-"source": "pba_infraccionesba",
-"notes": "sentido: Descendente; serie: NEO_0066",
-"rumbo": null,
-"rumbo_oficial": null
-},
-{
 "lat": -34.472757,
 "lon": -58.504409,
 "maxspeed": 60,
@@ -6486,17 +6541,6 @@
 "road": "Fray Luis Beltran",
 "source": "pba_infraccionesba",
 "notes": "sentido: Ascendente; serie: NEO_0196",
-"rumbo": null,
-"rumbo_oficial": null
-},
-{
-"lat": -34.48284585397,
-"lon": -58.682615099,
-"maxspeed": 60,
-"direction": null,
-"road": "Av. del Sesquicentenario",
-"source": "pba_infraccionesba",
-"notes": "sentido: Descendente; serie: NEO_0198",
 "rumbo": null,
 "rumbo_oficial": null
 },

@@ -494,11 +494,15 @@
 "lon": -57.819722,
 "maxspeed": 80,
 "direction": null,
-"road": "Ruta Provincial 2",
+"road": "RUTA PROVINCIAL 2.",
 "sentidos": [
 "sentido: Descendente",
 "sentido: Ascendente",
 "sentido: Ascendente",
+"sentido: Descendente",
+"sentido: Ascendente",
+"sentido: Ascendente",
+"sentido: Descendente",
 "sentido: Descendente"
 ],
 "rumbos": [
@@ -1825,24 +1829,6 @@
 "dos_manos": true
 },
 {
-"lat": -34.75341,
-"lon": -58.19065,
-"maxspeed": 130,
-"direction": null,
-"road": "Ruta Nacional 1",
-"sentidos": [
-"sentido: Ascendente",
-"sentido: Descendente"
-],
-"rumbos": [],
-"fuentes": [
-"pba"
-],
-"conflicto": null,
-"id": 99,
-"dos_manos": true
-},
-{
 "lat": -37.274111,
 "lon": -57.766472,
 "maxspeed": 80,
@@ -1863,7 +1849,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 100,
+"id": 99,
 "dos_manos": true
 },
 {
@@ -1883,7 +1869,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 101,
+"id": 100,
 "dos_manos": false
 },
 {
@@ -1900,7 +1886,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 102,
+"id": 101,
 "dos_manos": false
 },
 {
@@ -1921,7 +1907,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 103,
+"id": 102,
 "dos_manos": false
 },
 {
@@ -1942,7 +1928,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 104,
+"id": 103,
 "dos_manos": false
 },
 {
@@ -1962,7 +1948,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 105,
+"id": 104,
 "dos_manos": false
 },
 {
@@ -1980,7 +1966,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 106,
+"id": 105,
 "dos_manos": true
 },
 {
@@ -1998,7 +1984,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 107,
+"id": 106,
 "dos_manos": true
 },
 {
@@ -2015,7 +2001,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 108,
+"id": 107,
 "dos_manos": false
 },
 {
@@ -2032,7 +2018,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 109,
+"id": 108,
 "dos_manos": false
 },
 {
@@ -2049,7 +2035,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 110,
+"id": 109,
 "dos_manos": false
 },
 {
@@ -2066,7 +2052,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 111,
+"id": 110,
 "dos_manos": false
 },
 {
@@ -2084,7 +2070,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 112,
+"id": 111,
 "dos_manos": true
 },
 {
@@ -2104,7 +2090,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 113,
+"id": 112,
 "dos_manos": false
 },
 {
@@ -2124,7 +2110,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 114,
+"id": 113,
 "dos_manos": false
 },
 {
@@ -2142,7 +2128,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 115,
+"id": 114,
 "dos_manos": true
 },
 {
@@ -2159,7 +2145,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 116,
+"id": 115,
 "dos_manos": false
 },
 {
@@ -2176,7 +2162,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 117,
+"id": 116,
 "dos_manos": false
 },
 {
@@ -2193,7 +2179,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 118,
+"id": 117,
 "dos_manos": false
 },
 {
@@ -2210,7 +2196,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 119,
+"id": 118,
 "dos_manos": false
 },
 {
@@ -2228,7 +2214,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 120,
+"id": 119,
 "dos_manos": true
 },
 {
@@ -2246,7 +2232,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 121,
+"id": 120,
 "dos_manos": true
 },
 {
@@ -2263,7 +2249,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 122,
+"id": 121,
 "dos_manos": false
 },
 {
@@ -2280,7 +2266,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 123,
+"id": 122,
 "dos_manos": false
 },
 {
@@ -2297,7 +2283,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 124,
+"id": 123,
 "dos_manos": false
 },
 {
@@ -2314,7 +2300,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 125,
+"id": 124,
 "dos_manos": false
 },
 {
@@ -2331,7 +2317,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 126,
+"id": 125,
 "dos_manos": false
 },
 {
@@ -2349,7 +2335,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 127,
+"id": 126,
 "dos_manos": true
 },
 {
@@ -2366,7 +2352,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 128,
+"id": 127,
 "dos_manos": false
 },
 {
@@ -2386,7 +2372,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 129,
+"id": 128,
 "dos_manos": false
 },
 {
@@ -2403,7 +2389,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 130,
+"id": 129,
 "dos_manos": false
 },
 {
@@ -2420,7 +2406,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 131,
+"id": 130,
 "dos_manos": false
 },
 {
@@ -2438,8 +2424,25 @@
 "pba"
 ],
 "conflicto": null,
-"id": 132,
+"id": 131,
 "dos_manos": true
+},
+{
+"lat": -35.40581,
+"lon": -60.17405,
+"maxspeed": 60,
+"direction": null,
+"road": "Ruta Provincial 46",
+"sentidos": [
+"sentido: Ascendente"
+],
+"rumbos": [],
+"fuentes": [
+"pba"
+],
+"conflicto": null,
+"id": 132,
+"dos_manos": false
 },
 {
 "lat": -35.428981,
@@ -2460,6 +2463,40 @@
 "dos_manos": true
 },
 {
+"lat": -35.40516,
+"lon": -60.17714,
+"maxspeed": 60,
+"direction": null,
+"road": "Ruta Provincial 46",
+"sentidos": [
+"sentido: Descendente"
+],
+"rumbos": [],
+"fuentes": [
+"pba"
+],
+"conflicto": null,
+"id": 134,
+"dos_manos": false
+},
+{
+"lat": -35.41281,
+"lon": -60.0845,
+"maxspeed": 70,
+"direction": null,
+"road": "Ruta Provincial N 51",
+"sentidos": [
+"sentido: Ascendente"
+],
+"rumbos": [],
+"fuentes": [
+"pba"
+],
+"conflicto": null,
+"id": 135,
+"dos_manos": false
+},
+{
 "lat": -35.425374,
 "lon": -60.160213,
 "maxspeed": 60,
@@ -2474,7 +2511,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 134,
+"id": 136,
 "dos_manos": true
 },
 {
@@ -2493,7 +2530,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 135,
+"id": 137,
 "dos_manos": true
 },
 {
@@ -2511,7 +2548,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 136,
+"id": 138,
 "dos_manos": true
 },
 {
@@ -2529,8 +2566,25 @@
 "pba"
 ],
 "conflicto": null,
-"id": 137,
+"id": 139,
 "dos_manos": true
+},
+{
+"lat": -35.41637,
+"lon": -60.0844,
+"maxspeed": 60,
+"direction": null,
+"road": "Ruta Provincial N 51",
+"sentidos": [
+"sentido: Descendente"
+],
+"rumbos": [],
+"fuentes": [
+"pba"
+],
+"conflicto": null,
+"id": 140,
+"dos_manos": false
 },
 {
 "lat": -35.86255,
@@ -2552,7 +2606,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 138,
+"id": 141,
 "dos_manos": true
 },
 {
@@ -2571,7 +2625,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 139,
+"id": 142,
 "dos_manos": true
 },
 {
@@ -2591,7 +2645,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 140,
+"id": 143,
 "dos_manos": false
 },
 {
@@ -2611,7 +2665,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 141,
+"id": 144,
 "dos_manos": true
 },
 {
@@ -2630,7 +2684,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 142,
+"id": 145,
 "dos_manos": true
 },
 {
@@ -2638,17 +2692,18 @@
 "lon": -60.568102,
 "maxspeed": 60,
 "direction": null,
-"road": "AV. P FRONDIZI",
+"road": "FRONDIZI",
 "sentidos": [
-"sentido: Descendente"
+"sentido: Descendente",
+"sentido: Ascendente"
 ],
 "rumbos": [],
 "fuentes": [
 "pba"
 ],
 "conflicto": null,
-"id": 143,
-"dos_manos": false
+"id": 146,
+"dos_manos": true
 },
 {
 "lat": -33.52371,
@@ -2665,7 +2720,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 144,
+"id": 147,
 "dos_manos": true
 },
 {
@@ -2690,7 +2745,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 145,
+"id": 148,
 "dos_manos": true
 },
 {
@@ -2708,7 +2763,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 146,
+"id": 149,
 "dos_manos": false
 },
 {
@@ -2728,7 +2783,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 147,
+"id": 150,
 "dos_manos": true
 },
 {
@@ -2747,8 +2802,25 @@
 "pba"
 ],
 "conflicto": null,
-"id": 148,
+"id": 151,
 "dos_manos": true
+},
+{
+"lat": -35.46067,
+"lon": -60.0797,
+"maxspeed": 80,
+"direction": null,
+"road": "Ruta Provincial N 51",
+"sentidos": [
+"sentido: Descendente"
+],
+"rumbos": [],
+"fuentes": [
+"pba"
+],
+"conflicto": null,
+"id": 152,
+"dos_manos": false
 },
 {
 "lat": -35.02286,
@@ -2765,7 +2837,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 149,
+"id": 153,
 "dos_manos": true
 },
 {
@@ -2782,7 +2854,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 150,
+"id": 154,
 "dos_manos": false
 },
 {
@@ -2799,7 +2871,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 151,
+"id": 155,
 "dos_manos": false
 },
 {
@@ -2817,7 +2889,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 152,
+"id": 156,
 "dos_manos": false
 },
 {
@@ -2835,25 +2907,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 153,
-"dos_manos": false
-},
-{
-"lat": -36.980358,
-"lon": -60.285294,
-"maxspeed": 60,
-"direction": null,
-"road": "Ruta Provincial 51",
-"sentidos": [
-"sentido: Ascendente"
-],
-"rumbos": [],
-"fuentes": [
-"osm",
-"pba"
-],
-"conflicto": null,
-"id": 154,
+"id": 157,
 "dos_manos": false
 },
 {
@@ -2876,7 +2930,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 155,
+"id": 158,
 "dos_manos": true
 },
 {
@@ -2894,7 +2948,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 156,
+"id": 159,
 "dos_manos": false
 },
 {
@@ -2912,7 +2966,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 157,
+"id": 160,
 "dos_manos": false
 },
 {
@@ -2930,7 +2984,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 158,
+"id": 161,
 "dos_manos": false
 },
 {
@@ -2952,7 +3006,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 159,
+"id": 162,
 "dos_manos": true
 },
 {
@@ -2970,7 +3024,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 160,
+"id": 163,
 "dos_manos": false
 },
 {
@@ -2988,7 +3042,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 161,
+"id": 164,
 "dos_manos": false
 },
 {
@@ -3010,7 +3064,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 162,
+"id": 165,
 "dos_manos": true
 },
 {
@@ -3029,7 +3083,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 163,
+"id": 166,
 "dos_manos": true
 },
 {
@@ -3050,7 +3104,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 164,
+"id": 167,
 "dos_manos": false
 },
 {
@@ -3067,7 +3121,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 165,
+"id": 168,
 "dos_manos": false
 },
 {
@@ -3087,7 +3141,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 166,
+"id": 169,
 "dos_manos": false
 },
 {
@@ -3104,7 +3158,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 167,
+"id": 170,
 "dos_manos": false
 },
 {
@@ -3121,7 +3175,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 168,
+"id": 171,
 "dos_manos": false
 },
 {
@@ -3138,7 +3192,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 169,
+"id": 172,
 "dos_manos": false
 },
 {
@@ -3155,7 +3209,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 170,
+"id": 173,
 "dos_manos": false
 },
 {
@@ -3177,7 +3231,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 171,
+"id": 174,
 "dos_manos": true
 },
 {
@@ -3194,7 +3248,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 172,
+"id": 175,
 "dos_manos": false
 },
 {
@@ -3214,7 +3268,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 173,
+"id": 176,
 "dos_manos": false
 },
 {
@@ -3231,7 +3285,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 174,
+"id": 177,
 "dos_manos": false
 },
 {
@@ -3248,7 +3302,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 175,
+"id": 178,
 "dos_manos": false
 },
 {
@@ -3265,7 +3319,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 176,
+"id": 179,
 "dos_manos": false
 },
 {
@@ -3283,7 +3337,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 177,
+"id": 180,
 "dos_manos": true
 },
 {
@@ -3300,7 +3354,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 178,
+"id": 181,
 "dos_manos": false
 },
 {
@@ -3317,7 +3371,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 179,
+"id": 182,
 "dos_manos": false
 },
 {
@@ -3338,7 +3392,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 180,
+"id": 183,
 "dos_manos": false
 },
 {
@@ -3355,7 +3409,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 181,
+"id": 184,
 "dos_manos": false
 },
 {
@@ -3372,7 +3426,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 182,
+"id": 185,
 "dos_manos": false
 },
 {
@@ -3390,7 +3444,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 183,
+"id": 186,
 "dos_manos": true
 },
 {
@@ -3408,7 +3462,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 184,
+"id": 187,
 "dos_manos": true
 },
 {
@@ -3425,7 +3479,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 185,
+"id": 188,
 "dos_manos": false
 },
 {
@@ -3443,7 +3497,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 186,
+"id": 189,
 "dos_manos": true
 },
 {
@@ -3460,7 +3514,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 187,
+"id": 190,
 "dos_manos": false
 },
 {
@@ -3477,7 +3531,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 188,
+"id": 191,
 "dos_manos": false
 },
 {
@@ -3494,7 +3548,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 189,
+"id": 192,
 "dos_manos": false
 },
 {
@@ -3511,7 +3565,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 190,
+"id": 193,
 "dos_manos": false
 },
 {
@@ -3528,7 +3582,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 191,
+"id": 194,
 "dos_manos": false
 },
 {
@@ -3545,7 +3599,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 192,
+"id": 195,
 "dos_manos": false
 },
 {
@@ -3564,7 +3618,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 193,
+"id": 196,
 "dos_manos": false
 },
 {
@@ -3582,7 +3636,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 194,
+"id": 197,
 "dos_manos": true
 },
 {
@@ -3599,7 +3653,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 195,
+"id": 198,
 "dos_manos": false
 },
 {
@@ -3617,7 +3671,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 196,
+"id": 199,
 "dos_manos": false
 },
 {
@@ -3638,7 +3692,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 197,
+"id": 200,
 "dos_manos": false
 },
 {
@@ -3657,7 +3711,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 198,
+"id": 201,
 "dos_manos": false
 },
 {
@@ -3675,7 +3729,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 199,
+"id": 202,
 "dos_manos": true
 },
 {
@@ -3692,7 +3746,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 200,
+"id": 203,
 "dos_manos": false
 },
 {
@@ -3709,7 +3763,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 201,
+"id": 204,
 "dos_manos": false
 },
 {
@@ -3727,7 +3781,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 202,
+"id": 205,
 "dos_manos": true
 },
 {
@@ -3745,7 +3799,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 203,
+"id": 206,
 "dos_manos": false
 },
 {
@@ -3762,7 +3816,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 204,
+"id": 207,
 "dos_manos": false
 },
 {
@@ -3779,7 +3833,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 205,
+"id": 208,
 "dos_manos": false
 },
 {
@@ -3797,7 +3851,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 206,
+"id": 209,
 "dos_manos": true
 },
 {
@@ -3815,25 +3869,8 @@
 "pba"
 ],
 "conflicto": null,
-"id": 207,
+"id": 210,
 "dos_manos": true
-},
-{
-"lat": -34.47599,
-"lon": -58.55802,
-"maxspeed": 40,
-"direction": null,
-"road": "Jos Ingenieros",
-"sentidos": [
-"sentido: Ascendente"
-],
-"rumbos": [],
-"fuentes": [
-"pba"
-],
-"conflicto": null,
-"id": 208,
-"dos_manos": false
 },
 {
 "lat": -34.6301497,
@@ -3855,7 +3892,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 209,
+"id": 211,
 "dos_manos": true
 },
 {
@@ -3877,7 +3914,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 210,
+"id": 212,
 "dos_manos": true
 },
 {
@@ -3894,7 +3931,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 211,
+"id": 213,
 "dos_manos": false
 },
 {
@@ -3911,7 +3948,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 212,
+"id": 214,
 "dos_manos": false
 },
 {
@@ -3928,7 +3965,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 213,
+"id": 215,
 "dos_manos": false
 },
 {
@@ -3945,7 +3982,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 214,
+"id": 216,
 "dos_manos": false
 },
 {
@@ -3963,7 +4000,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 215,
+"id": 217,
 "dos_manos": true
 },
 {
@@ -3980,7 +4017,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 216,
+"id": 218,
 "dos_manos": false
 },
 {
@@ -3997,7 +4034,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 217,
+"id": 219,
 "dos_manos": false
 },
 {
@@ -4015,7 +4052,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 218,
+"id": 220,
 "dos_manos": true
 },
 {
@@ -4033,7 +4070,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 219,
+"id": 221,
 "dos_manos": true
 },
 {
@@ -4051,7 +4088,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 220,
+"id": 222,
 "dos_manos": true
 },
 {
@@ -4069,7 +4106,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 221,
+"id": 223,
 "dos_manos": true
 },
 {
@@ -4087,7 +4124,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 222,
+"id": 224,
 "dos_manos": false
 },
 {
@@ -4105,7 +4142,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 223,
+"id": 225,
 "dos_manos": true
 },
 {
@@ -4123,7 +4160,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 224,
+"id": 226,
 "dos_manos": true
 },
 {
@@ -4141,7 +4178,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 225,
+"id": 227,
 "dos_manos": true
 },
 {
@@ -4158,7 +4195,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 226,
+"id": 228,
 "dos_manos": false
 },
 {
@@ -4175,7 +4212,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 227,
+"id": 229,
 "dos_manos": false
 },
 {
@@ -4193,7 +4230,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 228,
+"id": 230,
 "dos_manos": true
 },
 {
@@ -4210,7 +4247,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 229,
+"id": 231,
 "dos_manos": false
 },
 {
@@ -4228,32 +4265,15 @@
 "pba"
 ],
 "conflicto": null,
-"id": 230,
+"id": 232,
 "dos_manos": true
 },
 {
-"lat": -34.56935,
-"lon": -58.65265,
+"lat": -35.45588,
+"lon": -60.08293,
 "maxspeed": 60,
 "direction": null,
-"road": "Tte. Gral. Julio Argentino Roca",
-"sentidos": [
-"sentido: Descendente"
-],
-"rumbos": [],
-"fuentes": [
-"pba"
-],
-"conflicto": null,
-"id": 231,
-"dos_manos": false
-},
-{
-"lat": -34.57007,
-"lon": -58.65199,
-"maxspeed": 60,
-"direction": null,
-"road": "Tte. Gral. Julio Argentino Roca",
+"road": "Ruta Provincial N 51",
 "sentidos": [
 "sentido: Ascendente"
 ],
@@ -4262,58 +4282,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 232,
-"dos_manos": false
-},
-{
-"lat": -34.58523,
-"lon": -58.63345,
-"maxspeed": 60,
-"direction": null,
-"road": "Tte. Gral. Julio Argentino Roca",
-"sentidos": [
-"sentido: Descendente"
-],
-"rumbos": [],
-"fuentes": [
-"pba"
-],
-"conflicto": null,
 "id": 233,
-"dos_manos": false
-},
-{
-"lat": -34.58801,
-"lon": -58.67183,
-"maxspeed": 60,
-"direction": null,
-"road": "Juana Manuela Gorriti",
-"sentidos": [
-"sentido: Descendente"
-],
-"rumbos": [],
-"fuentes": [
-"pba"
-],
-"conflicto": null,
-"id": 234,
-"dos_manos": false
-},
-{
-"lat": -34.58901,
-"lon": -58.67083,
-"maxspeed": 60,
-"direction": null,
-"road": "Juana Manuela Gorriti",
-"sentidos": [
-"sentido: Descendente"
-],
-"rumbos": [],
-"fuentes": [
-"pba"
-],
-"conflicto": null,
-"id": 235,
 "dos_manos": false
 },
 {
@@ -4330,7 +4299,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 236,
+"id": 234,
 "dos_manos": false
 },
 {
@@ -4349,7 +4318,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 237,
+"id": 235,
 "dos_manos": true
 },
 {
@@ -4369,7 +4338,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 238,
+"id": 236,
 "dos_manos": true
 },
 {
@@ -4387,7 +4356,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 239,
+"id": 237,
 "dos_manos": true
 },
 {
@@ -4406,7 +4375,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 240,
+"id": 238,
 "dos_manos": true
 },
 {
@@ -4424,7 +4393,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 241,
+"id": 239,
 "dos_manos": true
 },
 {
@@ -4442,7 +4411,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 242,
+"id": 240,
 "dos_manos": true
 },
 {
@@ -4460,7 +4429,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 243,
+"id": 241,
 "dos_manos": true
 },
 {
@@ -4477,7 +4446,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 244,
+"id": 242,
 "dos_manos": false
 },
 {
@@ -4498,7 +4467,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 245,
+"id": 243,
 "dos_manos": true
 },
 {
@@ -4515,7 +4484,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 246,
+"id": 244,
 "dos_manos": false
 },
 {
@@ -4532,7 +4501,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 247,
+"id": 245,
 "dos_manos": false
 },
 {
@@ -4554,7 +4523,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 248,
+"id": 246,
 "dos_manos": true
 },
 {
@@ -4571,7 +4540,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 249,
+"id": 247,
 "dos_manos": false
 },
 {
@@ -4588,7 +4557,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 250,
+"id": 248,
 "dos_manos": false
 },
 {
@@ -4607,7 +4576,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 251,
+"id": 249,
 "dos_manos": true
 },
 {
@@ -4625,7 +4594,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 252,
+"id": 250,
 "dos_manos": true
 },
 {
@@ -4643,7 +4612,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 253,
+"id": 251,
 "dos_manos": true
 },
 {
@@ -4652,6 +4621,42 @@
 "maxspeed": 60,
 "direction": null,
 "road": "Av. Circunvalacion y Av. Lia Brunet",
+"sentidos": [
+"sentido: Ascendente",
+"sentido: Descendente"
+],
+"rumbos": [],
+"fuentes": [
+"pba"
+],
+"conflicto": null,
+"id": 252,
+"dos_manos": true
+},
+{
+"lat": -35.64796539,
+"lon": -57.31771987,
+"maxspeed": 110,
+"direction": null,
+"road": "RUTA PROVINCIAL 11",
+"sentidos": [
+"sentido: Ascendente",
+"sentido: Descendente"
+],
+"rumbos": [],
+"fuentes": [
+"pba"
+],
+"conflicto": null,
+"id": 253,
+"dos_manos": true
+},
+{
+"lat": -35.70317687,
+"lon": -57.35330373,
+"maxspeed": 80,
+"direction": null,
+"road": "RUTA PROVINCIAL 11",
 "sentidos": [
 "sentido: Ascendente",
 "sentido: Descendente"
@@ -6141,23 +6146,6 @@
 "dos_manos": false
 },
 {
-"lat": -34.48423,
-"lon": -58.53204,
-"maxspeed": 60,
-"direction": null,
-"road": "AV. Marquez",
-"sentidos": [
-"sentido: Descendente"
-],
-"rumbos": [],
-"fuentes": [
-"pba"
-],
-"conflicto": null,
-"id": 338,
-"dos_manos": false
-},
-{
 "lat": -34.472757,
 "lon": -58.504409,
 "maxspeed": 60,
@@ -6172,7 +6160,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 339,
+"id": 338,
 "dos_manos": false
 },
 {
@@ -6189,7 +6177,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 340,
+"id": 339,
 "dos_manos": false
 },
 {
@@ -6207,7 +6195,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 341,
+"id": 340,
 "dos_manos": true
 },
 {
@@ -6227,7 +6215,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 342,
+"id": 341,
 "dos_manos": false
 },
 {
@@ -6249,7 +6237,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 343,
+"id": 342,
 "dos_manos": true
 },
 {
@@ -6266,7 +6254,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 344,
+"id": 343,
 "dos_manos": false
 },
 {
@@ -6288,7 +6276,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 345,
+"id": 344,
 "dos_manos": true
 },
 {
@@ -6305,7 +6293,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 346,
+"id": 345,
 "dos_manos": false
 },
 {
@@ -6323,7 +6311,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 347,
+"id": 346,
 "dos_manos": false
 },
 {
@@ -6341,7 +6329,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 348,
+"id": 347,
 "dos_manos": false
 },
 {
@@ -6358,7 +6346,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 349,
+"id": 348,
 "dos_manos": false
 },
 {
@@ -6375,7 +6363,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 350,
+"id": 349,
 "dos_manos": false
 },
 {
@@ -6395,7 +6383,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 351,
+"id": 350,
 "dos_manos": false
 },
 {
@@ -6415,7 +6403,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 352,
+"id": 351,
 "dos_manos": false
 },
 {
@@ -6432,7 +6420,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 353,
+"id": 352,
 "dos_manos": false
 },
 {
@@ -6449,7 +6437,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 354,
+"id": 353,
 "dos_manos": false
 },
 {
@@ -6466,7 +6454,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 355,
+"id": 354,
 "dos_manos": false
 },
 {
@@ -6486,7 +6474,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 356,
+"id": 355,
 "dos_manos": false
 },
 {
@@ -6506,7 +6494,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 357,
+"id": 356,
 "dos_manos": false
 },
 {
@@ -6526,7 +6514,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 358,
+"id": 357,
 "dos_manos": false
 },
 {
@@ -6546,7 +6534,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 359,
+"id": 358,
 "dos_manos": false
 },
 {
@@ -6563,7 +6551,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 360,
+"id": 359,
 "dos_manos": false
 },
 {
@@ -6581,7 +6569,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 361,
+"id": 360,
 "dos_manos": false
 },
 {
@@ -6598,28 +6586,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 362,
-"dos_manos": false
-},
-{
-"lat": -34.48284585397,
-"lon": -58.682615099,
-"maxspeed": 60,
-"direction": null,
-"road": "Av. del Sesquicentenario",
-"sentidos": [
-"sentido: Descendente"
-],
-"rumbos": [
-59,
-239
-],
-"fuentes": [
-"osm",
-"pba"
-],
-"conflicto": null,
-"id": 363,
+"id": 361,
 "dos_manos": false
 },
 {
@@ -6636,7 +6603,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 364,
+"id": 362,
 "dos_manos": false
 },
 {
@@ -6653,7 +6620,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 365,
+"id": 363,
 "dos_manos": false
 },
 {
@@ -6670,7 +6637,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 366,
+"id": 364,
 "dos_manos": false
 },
 {
@@ -6687,7 +6654,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 367,
+"id": 365,
 "dos_manos": false
 },
 {
@@ -6704,7 +6671,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 368,
+"id": 366,
 "dos_manos": false
 },
 {
@@ -6721,7 +6688,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 369,
+"id": 367,
 "dos_manos": false
 },
 {
@@ -6738,7 +6705,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 370,
+"id": 368,
 "dos_manos": false
 },
 {
@@ -6756,7 +6723,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 371,
+"id": 369,
 "dos_manos": true
 },
 {
@@ -6778,7 +6745,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 372,
+"id": 370,
 "dos_manos": true
 },
 {
@@ -6798,7 +6765,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 373,
+"id": 371,
 "dos_manos": false
 },
 {
@@ -6815,7 +6782,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 374,
+"id": 372,
 "dos_manos": false
 },
 {
@@ -6832,7 +6799,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 375,
+"id": 373,
 "dos_manos": false
 },
 {
@@ -6849,7 +6816,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 376,
+"id": 374,
 "dos_manos": false
 },
 {
@@ -6866,7 +6833,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 377,
+"id": 375,
 "dos_manos": false
 },
 {
@@ -6884,7 +6851,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 378,
+"id": 376,
 "dos_manos": true
 },
 {
@@ -6901,7 +6868,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 379,
+"id": 377,
 "dos_manos": false
 },
 {
@@ -6918,7 +6885,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 380,
+"id": 378,
 "dos_manos": false
 },
 {
@@ -6935,7 +6902,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 381,
+"id": 379,
 "dos_manos": false
 },
 {
@@ -6953,7 +6920,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 382,
+"id": 380,
 "dos_manos": true
 },
 {
@@ -6970,7 +6937,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 383,
+"id": 381,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -6989,7 +6956,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 384,
+"id": 382,
 "dos_manos": true
 },
 {
@@ -7006,7 +6973,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 385,
+"id": 383,
 "dos_manos": false
 },
 {
@@ -7023,7 +6990,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 386,
+"id": 384,
 "dos_manos": false
 },
 {
@@ -7040,7 +7007,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 387,
+"id": 385,
 "dos_manos": false
 },
 {
@@ -7057,7 +7024,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 388,
+"id": 386,
 "dos_manos": false
 },
 {
@@ -7075,7 +7042,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 389,
+"id": 387,
 "dos_manos": true
 },
 {
@@ -7092,7 +7059,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 390,
+"id": 388,
 "dos_manos": false
 },
 {
@@ -7109,7 +7076,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 391,
+"id": 389,
 "dos_manos": false
 },
 {
@@ -7126,7 +7093,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 392,
+"id": 390,
 "dos_manos": false
 },
 {
@@ -7144,7 +7111,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 393,
+"id": 391,
 "dos_manos": true
 },
 {
@@ -7162,7 +7129,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 394,
+"id": 392,
 "dos_manos": true
 },
 {
@@ -7179,7 +7146,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 395,
+"id": 393,
 "dos_manos": false
 },
 {
@@ -7196,7 +7163,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 396,
+"id": 394,
 "dos_manos": false
 },
 {
@@ -7213,7 +7180,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 397,
+"id": 395,
 "dos_manos": false
 },
 {
@@ -7230,7 +7197,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 398,
+"id": 396,
 "dos_manos": false
 },
 {
@@ -7248,7 +7215,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 399,
+"id": 397,
 "dos_manos": false
 },
 {
@@ -7265,7 +7232,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 400,
+"id": 398,
 "dos_manos": false
 },
 {
@@ -7282,7 +7249,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 401,
+"id": 399,
 "dos_manos": false
 },
 {
@@ -7299,7 +7266,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 402,
+"id": 400,
 "dos_manos": false
 },
 {
@@ -7319,7 +7286,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 403,
+"id": 401,
 "dos_manos": false
 },
 {
@@ -7336,7 +7303,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 404,
+"id": 402,
 "dos_manos": false
 },
 {
@@ -7354,7 +7321,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 405,
+"id": 403,
 "dos_manos": true
 },
 {
@@ -7371,7 +7338,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 406,
+"id": 404,
 "dos_manos": false
 },
 {
@@ -7388,7 +7355,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 407,
+"id": 405,
 "dos_manos": false
 },
 {
@@ -7406,7 +7373,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 408,
+"id": 406,
 "dos_manos": false
 },
 {
@@ -7424,7 +7391,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 409,
+"id": 407,
 "dos_manos": false
 },
 {
@@ -7441,7 +7408,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 410,
+"id": 408,
 "dos_manos": false
 },
 {
@@ -7458,7 +7425,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 411,
+"id": 409,
 "dos_manos": false
 },
 {
@@ -7477,7 +7444,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 412,
+"id": 410,
 "dos_manos": true
 },
 {
@@ -7494,7 +7461,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 413,
+"id": 411,
 "dos_manos": false
 },
 {
@@ -7515,7 +7482,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 414,
+"id": 412,
 "dos_manos": false
 },
 {
@@ -7532,7 +7499,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 415,
+"id": 413,
 "dos_manos": false
 },
 {
@@ -7551,7 +7518,7 @@
 "pba"
 ],
 "conflicto": null,
-"id": 416,
+"id": 414,
 "dos_manos": true
 },
 {
@@ -7568,7 +7535,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 417,
+"id": 415,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -7586,7 +7553,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 418,
+"id": 416,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -7604,7 +7571,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 419,
+"id": 417,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -7622,7 +7589,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 420,
+"id": 418,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -7640,7 +7607,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 421,
+"id": 419,
 "dos_manos": false
 },
 {
@@ -7655,7 +7622,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 422,
+"id": 420,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -7671,7 +7638,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 423,
+"id": 421,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -7689,7 +7656,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 424,
+"id": 422,
 "dos_manos": false
 },
 {
@@ -7706,7 +7673,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 425,
+"id": 423,
 "dos_manos": false
 },
 {
@@ -7723,7 +7690,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 426,
+"id": 424,
 "dos_manos": false
 },
 {
@@ -7740,7 +7707,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 427,
+"id": 425,
 "dos_manos": false
 },
 {
@@ -7757,7 +7724,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 428,
+"id": 426,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -7775,7 +7742,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 429,
+"id": 427,
 "dos_manos": false
 },
 {
@@ -7792,7 +7759,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 430,
+"id": 428,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -7810,7 +7777,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 431,
+"id": 429,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -7828,7 +7795,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 432,
+"id": 430,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -7846,7 +7813,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 433,
+"id": 431,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -7864,7 +7831,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 434,
+"id": 432,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -7882,7 +7849,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 435,
+"id": 433,
 "dos_manos": false
 },
 {
@@ -7897,7 +7864,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 436,
+"id": 434,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -7915,7 +7882,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 437,
+"id": 435,
 "dos_manos": false
 },
 {
@@ -7932,7 +7899,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 438,
+"id": 436,
 "dos_manos": false
 },
 {
@@ -7949,7 +7916,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 439,
+"id": 437,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -7967,7 +7934,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 440,
+"id": 438,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -7985,7 +7952,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 441,
+"id": 439,
 "dos_manos": false
 },
 {
@@ -8002,7 +7969,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 442,
+"id": 440,
 "dos_manos": false
 },
 {
@@ -8019,7 +7986,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 443,
+"id": 441,
 "dos_manos": false
 },
 {
@@ -8036,7 +8003,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 444,
+"id": 442,
 "dos_manos": false
 },
 {
@@ -8053,7 +8020,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 445,
+"id": 443,
 "dos_manos": false
 },
 {
@@ -8071,7 +8038,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 446,
+"id": 444,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -8090,7 +8057,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 447,
+"id": 445,
 "dos_manos": false
 },
 {
@@ -8108,7 +8075,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 448,
+"id": 446,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -8128,7 +8095,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 449,
+"id": 447,
 "dos_manos": false
 },
 {
@@ -8147,7 +8114,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 450,
+"id": 448,
 "dos_manos": true
 },
 {
@@ -8165,7 +8132,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 451,
+"id": 449,
 "dos_manos": false
 },
 {
@@ -8183,7 +8150,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 452,
+"id": 450,
 "dos_manos": false
 },
 {
@@ -8201,7 +8168,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 453,
+"id": 451,
 "dos_manos": false
 },
 {
@@ -8218,7 +8185,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 454,
+"id": 452,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -8236,7 +8203,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 455,
+"id": 453,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -8255,7 +8222,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 456,
+"id": 454,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -8274,7 +8241,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 457,
+"id": 455,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -8292,7 +8259,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 458,
+"id": 456,
 "dos_manos": false
 },
 {
@@ -8309,7 +8276,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 459,
+"id": 457,
 "dos_manos": false
 },
 {
@@ -8327,7 +8294,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 460,
+"id": 458,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -8346,7 +8313,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 461,
+"id": 459,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -8365,7 +8332,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 462,
+"id": 460,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -8384,7 +8351,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 463,
+"id": 461,
 "dos_manos": false
 },
 {
@@ -8399,7 +8366,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 464,
+"id": 462,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -8415,7 +8382,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 465,
+"id": 463,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -8434,7 +8401,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 466,
+"id": 464,
 "dos_manos": false
 },
 {
@@ -8452,7 +8419,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 467,
+"id": 465,
 "dos_manos": false
 },
 {
@@ -8467,7 +8434,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 468,
+"id": 466,
 "dos_manos": false
 },
 {
@@ -8482,7 +8449,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 469,
+"id": 467,
 "dos_manos": false
 },
 {
@@ -8497,7 +8464,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 470,
+"id": 468,
 "dos_manos": false
 },
 {
@@ -8512,7 +8479,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 471,
+"id": 469,
 "dos_manos": false
 },
 {
@@ -8527,7 +8494,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 472,
+"id": 470,
 "dos_manos": false
 },
 {
@@ -8546,7 +8513,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 473,
+"id": 471,
 "dos_manos": false
 },
 {
@@ -8564,7 +8531,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 474,
+"id": 472,
 "dos_manos": false
 },
 {
@@ -8579,7 +8546,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 475,
+"id": 473,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -8598,7 +8565,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 476,
+"id": 474,
 "dos_manos": false
 },
 {
@@ -8613,7 +8580,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 477,
+"id": 475,
 "dos_manos": false
 },
 {
@@ -8628,7 +8595,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 478,
+"id": 476,
 "dos_manos": false
 },
 {
@@ -8645,7 +8612,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 479,
+"id": 477,
 "dos_manos": false
 },
 {
@@ -8662,7 +8629,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 480,
+"id": 478,
 "dos_manos": false
 },
 {
@@ -8680,7 +8647,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 481,
+"id": 479,
 "dos_manos": false
 },
 {
@@ -8697,7 +8664,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 482,
+"id": 480,
 "dos_manos": false
 },
 {
@@ -8714,7 +8681,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 483,
+"id": 481,
 "dos_manos": false
 },
 {
@@ -8733,7 +8700,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 484,
+"id": 482,
 "dos_manos": false
 },
 {
@@ -8750,7 +8717,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 485,
+"id": 483,
 "dos_manos": false
 },
 {
@@ -8768,7 +8735,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 486,
+"id": 484,
 "dos_manos": false
 },
 {
@@ -8787,7 +8754,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 487,
+"id": 485,
 "dos_manos": false
 },
 {
@@ -8805,7 +8772,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 488,
+"id": 486,
 "dos_manos": false
 },
 {
@@ -8820,7 +8787,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 489,
+"id": 487,
 "dos_manos": false
 },
 {
@@ -8837,7 +8804,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 490,
+"id": 488,
 "dos_manos": false
 },
 {
@@ -8855,7 +8822,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 491,
+"id": 489,
 "dos_manos": false
 },
 {
@@ -8873,7 +8840,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 492,
+"id": 490,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -8892,7 +8859,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 493,
+"id": 491,
 "dos_manos": false
 },
 {
@@ -8910,7 +8877,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 494,
+"id": 492,
 "dos_manos": true
 },
 {
@@ -8928,7 +8895,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 495,
+"id": 493,
 "dos_manos": false
 },
 {
@@ -8945,7 +8912,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 496,
+"id": 494,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -8963,7 +8930,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 497,
+"id": 495,
 "dos_manos": false
 },
 {
@@ -8980,7 +8947,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 498,
+"id": 496,
 "dos_manos": false
 },
 {
@@ -8997,7 +8964,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 499,
+"id": 497,
 "dos_manos": false
 },
 {
@@ -9014,7 +8981,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 500,
+"id": 498,
 "dos_manos": false
 },
 {
@@ -9029,7 +8996,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 501,
+"id": 499,
 "dos_manos": false
 },
 {
@@ -9047,7 +9014,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 502,
+"id": 500,
 "dos_manos": false
 },
 {
@@ -9062,7 +9029,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 503,
+"id": 501,
 "dos_manos": false
 },
 {
@@ -9079,7 +9046,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 504,
+"id": 502,
 "dos_manos": false
 },
 {
@@ -9096,7 +9063,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 505,
+"id": 503,
 "dos_manos": false
 },
 {
@@ -9111,7 +9078,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 506,
+"id": 504,
 "dos_manos": false
 },
 {
@@ -9126,7 +9093,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 507,
+"id": 505,
 "dos_manos": false
 },
 {
@@ -9141,7 +9108,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 508,
+"id": 506,
 "dos_manos": false
 },
 {
@@ -9156,7 +9123,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 509,
+"id": 507,
 "dos_manos": false
 },
 {
@@ -9171,7 +9138,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 510,
+"id": 508,
 "dos_manos": false
 },
 {
@@ -9186,7 +9153,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 511,
+"id": 509,
 "dos_manos": false
 },
 {
@@ -9201,7 +9168,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 512,
+"id": 510,
 "dos_manos": false
 },
 {
@@ -9219,7 +9186,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 513,
+"id": 511,
 "dos_manos": false
 },
 {
@@ -9237,7 +9204,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 514,
+"id": 512,
 "dos_manos": false
 },
 {
@@ -9252,7 +9219,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 515,
+"id": 513,
 "dos_manos": false
 },
 {
@@ -9267,7 +9234,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 516,
+"id": 514,
 "dos_manos": false
 },
 {
@@ -9282,7 +9249,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 517,
+"id": 515,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -9301,7 +9268,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 518,
+"id": 516,
 "dos_manos": false
 },
 {
@@ -9318,7 +9285,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 519,
+"id": 517,
 "dos_manos": false
 },
 {
@@ -9335,7 +9302,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 520,
+"id": 518,
 "dos_manos": false
 },
 {
@@ -9350,7 +9317,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 521,
+"id": 519,
 "dos_manos": false
 },
 {
@@ -9367,7 +9334,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 522,
+"id": 520,
 "dos_manos": false
 },
 {
@@ -9384,7 +9351,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 523,
+"id": 521,
 "dos_manos": false
 },
 {
@@ -9402,7 +9369,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 524,
+"id": 522,
 "dos_manos": false
 },
 {
@@ -9420,7 +9387,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 525,
+"id": 523,
 "dos_manos": false
 },
 {
@@ -9435,7 +9402,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 526,
+"id": 524,
 "dos_manos": false
 },
 {
@@ -9452,7 +9419,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 527,
+"id": 525,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -9468,7 +9435,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 528,
+"id": 526,
 "dos_manos": false
 },
 {
@@ -9485,7 +9452,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 529,
+"id": 527,
 "dos_manos": false
 },
 {
@@ -9502,7 +9469,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 530,
+"id": 528,
 "dos_manos": false
 },
 {
@@ -9520,7 +9487,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 531,
+"id": 529,
 "dos_manos": false
 },
 {
@@ -9535,7 +9502,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 532,
+"id": 530,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -9551,7 +9518,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 533,
+"id": 531,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -9567,7 +9534,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 534,
+"id": 532,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -9583,7 +9550,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 535,
+"id": 533,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -9599,7 +9566,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 536,
+"id": 534,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -9615,7 +9582,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 537,
+"id": 535,
 "dos_manos": false
 },
 {
@@ -9630,7 +9597,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 538,
+"id": 536,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -9646,7 +9613,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 539,
+"id": 537,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -9662,7 +9629,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 540,
+"id": 538,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -9678,7 +9645,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 541,
+"id": 539,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -9694,7 +9661,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 542,
+"id": 540,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -9710,7 +9677,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 543,
+"id": 541,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -9726,7 +9693,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 544,
+"id": 542,
 "dos_manos": false
 },
 {
@@ -9741,7 +9708,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 545,
+"id": 543,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -9759,7 +9726,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 546,
+"id": 544,
 "dos_manos": false
 },
 {
@@ -9776,7 +9743,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 547,
+"id": 545,
 "dos_manos": false
 },
 {
@@ -9793,7 +9760,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 548,
+"id": 546,
 "dos_manos": false
 },
 {
@@ -9810,7 +9777,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 549,
+"id": 547,
 "dos_manos": false
 },
 {
@@ -9827,7 +9794,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 550,
+"id": 548,
 "dos_manos": false
 },
 {
@@ -9844,7 +9811,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 551,
+"id": 549,
 "dos_manos": false
 },
 {
@@ -9861,7 +9828,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 552,
+"id": 550,
 "dos_manos": false
 },
 {
@@ -9880,7 +9847,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 553,
+"id": 551,
 "dos_manos": true
 },
 {
@@ -9897,7 +9864,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 554,
+"id": 552,
 "dos_manos": false
 },
 {
@@ -9914,7 +9881,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 555,
+"id": 553,
 "dos_manos": false
 },
 {
@@ -9933,7 +9900,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 556,
+"id": 554,
 "dos_manos": true
 },
 {
@@ -9950,7 +9917,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 557,
+"id": 555,
 "dos_manos": false
 },
 {
@@ -9969,7 +9936,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 558,
+"id": 556,
 "dos_manos": true
 },
 {
@@ -9986,7 +9953,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 559,
+"id": 557,
 "dos_manos": false
 },
 {
@@ -10003,7 +9970,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 560,
+"id": 558,
 "dos_manos": false
 },
 {
@@ -10020,7 +9987,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 561,
+"id": 559,
 "dos_manos": false
 },
 {
@@ -10037,7 +10004,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 562,
+"id": 560,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10055,7 +10022,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 563,
+"id": 561,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10074,7 +10041,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 564,
+"id": 562,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10092,7 +10059,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 565,
+"id": 563,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10108,7 +10075,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 566,
+"id": 564,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10124,7 +10091,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 567,
+"id": 565,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10140,7 +10107,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 568,
+"id": 566,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10156,7 +10123,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 569,
+"id": 567,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10172,7 +10139,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 570,
+"id": 568,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10188,7 +10155,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 571,
+"id": 569,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10204,7 +10171,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 572,
+"id": 570,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10220,7 +10187,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 573,
+"id": 571,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10238,7 +10205,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 574,
+"id": 572,
 "dos_manos": false
 },
 {
@@ -10255,7 +10222,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 575,
+"id": 573,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10271,7 +10238,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 576,
+"id": 574,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10290,7 +10257,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 577,
+"id": 575,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10306,7 +10273,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 578,
+"id": 576,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10322,7 +10289,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 579,
+"id": 577,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10338,7 +10305,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 580,
+"id": 578,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10356,7 +10323,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 581,
+"id": 579,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10372,7 +10339,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 582,
+"id": 580,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10388,7 +10355,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 583,
+"id": 581,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10404,7 +10371,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 584,
+"id": 582,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10423,7 +10390,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 585,
+"id": 583,
 "dos_manos": false
 },
 {
@@ -10441,7 +10408,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 586,
+"id": 584,
 "dos_manos": false
 },
 {
@@ -10459,7 +10426,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 587,
+"id": 585,
 "dos_manos": false
 },
 {
@@ -10476,7 +10443,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 588,
+"id": 586,
 "dos_manos": false
 },
 {
@@ -10493,7 +10460,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 589,
+"id": 587,
 "dos_manos": false
 },
 {
@@ -10510,7 +10477,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 590,
+"id": 588,
 "dos_manos": false
 },
 {
@@ -10528,7 +10495,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 591,
+"id": 589,
 "dos_manos": false
 },
 {
@@ -10546,7 +10513,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 592,
+"id": 590,
 "dos_manos": false
 },
 {
@@ -10563,7 +10530,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 593,
+"id": 591,
 "dos_manos": false
 },
 {
@@ -10580,7 +10547,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 594,
+"id": 592,
 "dos_manos": false
 },
 {
@@ -10597,7 +10564,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 595,
+"id": 593,
 "dos_manos": false
 },
 {
@@ -10614,7 +10581,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 596,
+"id": 594,
 "dos_manos": false
 },
 {
@@ -10631,7 +10598,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 597,
+"id": 595,
 "dos_manos": false
 },
 {
@@ -10648,7 +10615,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 598,
+"id": 596,
 "dos_manos": false
 },
 {
@@ -10666,7 +10633,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 599,
+"id": 597,
 "dos_manos": false
 },
 {
@@ -10681,7 +10648,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 600,
+"id": 598,
 "dos_manos": false
 },
 {
@@ -10698,7 +10665,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 601,
+"id": 599,
 "dos_manos": false
 },
 {
@@ -10713,7 +10680,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 602,
+"id": 600,
 "dos_manos": false
 },
 {
@@ -10728,7 +10695,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 603,
+"id": 601,
 "dos_manos": false
 },
 {
@@ -10743,7 +10710,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 604,
+"id": 602,
 "dos_manos": false
 },
 {
@@ -10760,7 +10727,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 605,
+"id": 603,
 "dos_manos": false
 },
 {
@@ -10777,7 +10744,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 606,
+"id": 604,
 "dos_manos": false
 },
 {
@@ -10794,7 +10761,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 607,
+"id": 605,
 "dos_manos": false
 },
 {
@@ -10811,7 +10778,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 608,
+"id": 606,
 "dos_manos": false
 },
 {
@@ -10829,7 +10796,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 609,
+"id": 607,
 "dos_manos": false
 },
 {
@@ -10844,7 +10811,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 610,
+"id": 608,
 "dos_manos": false
 },
 {
@@ -10860,7 +10827,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 611,
+"id": 609,
 "dos_manos": false
 },
 {
@@ -10875,7 +10842,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 612,
+"id": 610,
 "dos_manos": false
 },
 {
@@ -10890,7 +10857,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 613,
+"id": 611,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10906,7 +10873,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 614,
+"id": 612,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10922,7 +10889,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 615,
+"id": 613,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10938,7 +10905,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 616,
+"id": 614,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -10956,7 +10923,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 617,
+"id": 615,
 "dos_manos": false
 },
 {
@@ -10971,7 +10938,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 618,
+"id": 616,
 "dos_manos": false
 },
 {
@@ -10986,7 +10953,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 619,
+"id": 617,
 "dos_manos": false
 },
 {
@@ -11001,7 +10968,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 620,
+"id": 618,
 "dos_manos": false
 },
 {
@@ -11016,7 +10983,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 621,
+"id": 619,
 "dos_manos": false
 },
 {
@@ -11033,7 +11000,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 622,
+"id": 620,
 "dos_manos": false
 },
 {
@@ -11048,7 +11015,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 623,
+"id": 621,
 "dos_manos": false
 },
 {
@@ -11065,7 +11032,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 624,
+"id": 622,
 "dos_manos": false
 },
 {
@@ -11080,7 +11047,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 625,
+"id": 623,
 "dos_manos": false
 },
 {
@@ -11095,7 +11062,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 626,
+"id": 624,
 "dos_manos": false
 },
 {
@@ -11110,7 +11077,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 627,
+"id": 625,
 "dos_manos": false
 },
 {
@@ -11125,7 +11092,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 628,
+"id": 626,
 "dos_manos": false
 },
 {
@@ -11140,7 +11107,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 629,
+"id": 627,
 "dos_manos": false
 },
 {
@@ -11155,7 +11122,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 630,
+"id": 628,
 "dos_manos": false
 },
 {
@@ -11170,7 +11137,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 631,
+"id": 629,
 "dos_manos": false
 },
 {
@@ -11185,7 +11152,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 632,
+"id": 630,
 "dos_manos": false
 },
 {
@@ -11200,7 +11167,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 633,
+"id": 631,
 "dos_manos": false
 },
 {
@@ -11215,7 +11182,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 634,
+"id": 632,
 "dos_manos": false
 },
 {
@@ -11230,7 +11197,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 635,
+"id": 633,
 "dos_manos": false
 },
 {
@@ -11245,7 +11212,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 636,
+"id": 634,
 "dos_manos": false
 },
 {
@@ -11262,7 +11229,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 637,
+"id": 635,
 "dos_manos": false
 },
 {
@@ -11279,7 +11246,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 638,
+"id": 636,
 "dos_manos": false
 },
 {
@@ -11296,7 +11263,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 639,
+"id": 637,
 "dos_manos": false
 },
 {
@@ -11313,7 +11280,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 640,
+"id": 638,
 "dos_manos": false
 },
 {
@@ -11328,7 +11295,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 641,
+"id": 639,
 "dos_manos": false
 },
 {
@@ -11345,7 +11312,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 642,
+"id": 640,
 "dos_manos": false
 },
 {
@@ -11362,7 +11329,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 643,
+"id": 641,
 "dos_manos": false
 },
 {
@@ -11377,7 +11344,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 644,
+"id": 642,
 "dos_manos": false
 },
 {
@@ -11392,7 +11359,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 645,
+"id": 643,
 "dos_manos": false
 },
 {
@@ -11409,7 +11376,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 646,
+"id": 644,
 "dos_manos": false
 },
 {
@@ -11426,7 +11393,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 647,
+"id": 645,
 "dos_manos": false
 },
 {
@@ -11443,7 +11410,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 648,
+"id": 646,
 "dos_manos": false
 },
 {
@@ -11460,7 +11427,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 649,
+"id": 647,
 "dos_manos": false
 },
 {
@@ -11475,7 +11442,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 650,
+"id": 648,
 "dos_manos": false
 },
 {
@@ -11490,7 +11457,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 651,
+"id": 649,
 "dos_manos": false
 },
 {
@@ -11507,7 +11474,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 652,
+"id": 650,
 "dos_manos": false
 },
 {
@@ -11522,7 +11489,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 653,
+"id": 651,
 "dos_manos": false
 },
 {
@@ -11539,7 +11506,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 654,
+"id": 652,
 "dos_manos": false
 },
 {
@@ -11557,7 +11524,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 655,
+"id": 653,
 "dos_manos": false
 },
 {
@@ -11572,7 +11539,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 656,
+"id": 654,
 "dos_manos": false
 },
 {
@@ -11587,7 +11554,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 657,
+"id": 655,
 "dos_manos": false
 },
 {
@@ -11602,7 +11569,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 658,
+"id": 656,
 "dos_manos": false
 },
 {
@@ -11617,7 +11584,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 659,
+"id": 657,
 "dos_manos": false
 },
 {
@@ -11632,7 +11599,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 660,
+"id": 658,
 "dos_manos": false
 },
 {
@@ -11649,7 +11616,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 661,
+"id": 659,
 "dos_manos": false
 },
 {
@@ -11666,7 +11633,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 662,
+"id": 660,
 "dos_manos": false
 },
 {
@@ -11683,7 +11650,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 663,
+"id": 661,
 "dos_manos": false
 },
 {
@@ -11700,7 +11667,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 664,
+"id": 662,
 "dos_manos": false
 },
 {
@@ -11717,7 +11684,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 665,
+"id": 663,
 "dos_manos": false
 },
 {
@@ -11734,7 +11701,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 666,
+"id": 664,
 "dos_manos": false
 },
 {
@@ -11751,7 +11718,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 667,
+"id": 665,
 "dos_manos": false
 },
 {
@@ -11768,7 +11735,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 668,
+"id": 666,
 "dos_manos": false
 },
 {
@@ -11785,7 +11752,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 669,
+"id": 667,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -11803,7 +11770,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 670,
+"id": 668,
 "dos_manos": false
 },
 {
@@ -11820,7 +11787,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 671,
+"id": 669,
 "dos_manos": false
 },
 {
@@ -11837,7 +11804,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 672,
+"id": 670,
 "dos_manos": false
 },
 {
@@ -11852,7 +11819,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 673,
+"id": 671,
 "dos_manos": false
 },
 {
@@ -11869,7 +11836,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 674,
+"id": 672,
 "dos_manos": false
 },
 {
@@ -11884,7 +11851,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 675,
+"id": 673,
 "dos_manos": false
 },
 {
@@ -11901,7 +11868,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 676,
+"id": 674,
 "dos_manos": false
 },
 {
@@ -11918,7 +11885,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 677,
+"id": 675,
 "dos_manos": false
 },
 {
@@ -11935,7 +11902,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 678,
+"id": 676,
 "dos_manos": false
 },
 {
@@ -11952,7 +11919,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 679,
+"id": 677,
 "dos_manos": false
 },
 {
@@ -11969,7 +11936,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 680,
+"id": 678,
 "dos_manos": false
 },
 {
@@ -11986,7 +11953,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 681,
+"id": 679,
 "dos_manos": false
 },
 {
@@ -12003,7 +11970,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 682,
+"id": 680,
 "dos_manos": false
 },
 {
@@ -12020,7 +11987,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 683,
+"id": 681,
 "dos_manos": false
 },
 {
@@ -12037,7 +12004,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 684,
+"id": 682,
 "dos_manos": false
 },
 {
@@ -12054,7 +12021,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 685,
+"id": 683,
 "dos_manos": false
 },
 {
@@ -12071,7 +12038,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 686,
+"id": 684,
 "dos_manos": false
 },
 {
@@ -12088,7 +12055,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 687,
+"id": 685,
 "dos_manos": false
 },
 {
@@ -12105,7 +12072,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 688,
+"id": 686,
 "dos_manos": false
 },
 {
@@ -12122,7 +12089,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 689,
+"id": 687,
 "dos_manos": false
 },
 {
@@ -12140,7 +12107,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 690,
+"id": 688,
 "dos_manos": false
 },
 {
@@ -12157,7 +12124,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 691,
+"id": 689,
 "dos_manos": false
 },
 {
@@ -12172,7 +12139,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 692,
+"id": 690,
 "dos_manos": false
 },
 {
@@ -12189,7 +12156,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 693,
+"id": 691,
 "dos_manos": false
 },
 {
@@ -12206,7 +12173,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 694,
+"id": 692,
 "dos_manos": false
 },
 {
@@ -12223,7 +12190,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 695,
+"id": 693,
 "dos_manos": false
 },
 {
@@ -12240,7 +12207,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 696,
+"id": 694,
 "dos_manos": false
 },
 {
@@ -12257,7 +12224,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 697,
+"id": 695,
 "dos_manos": false
 },
 {
@@ -12274,7 +12241,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 698,
+"id": 696,
 "dos_manos": false
 },
 {
@@ -12291,7 +12258,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 699,
+"id": 697,
 "dos_manos": false
 },
 {
@@ -12308,7 +12275,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 700,
+"id": 698,
 "dos_manos": false
 },
 {
@@ -12325,7 +12292,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 701,
+"id": 699,
 "dos_manos": false
 },
 {
@@ -12342,7 +12309,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 702,
+"id": 700,
 "dos_manos": false
 },
 {
@@ -12359,7 +12326,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 703,
+"id": 701,
 "dos_manos": false
 },
 {
@@ -12377,7 +12344,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 704,
+"id": 702,
 "dos_manos": false
 },
 {
@@ -12394,7 +12361,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 705,
+"id": 703,
 "dos_manos": false
 },
 {
@@ -12412,7 +12379,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 706,
+"id": 704,
 "dos_manos": false
 },
 {
@@ -12429,7 +12396,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 707,
+"id": 705,
 "dos_manos": false
 },
 {
@@ -12447,7 +12414,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 708,
+"id": 706,
 "dos_manos": false
 },
 {
@@ -12464,7 +12431,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 709,
+"id": 707,
 "dos_manos": false
 },
 {
@@ -12481,7 +12448,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 710,
+"id": 708,
 "dos_manos": false
 },
 {
@@ -12498,7 +12465,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 711,
+"id": 709,
 "dos_manos": false
 },
 {
@@ -12513,7 +12480,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 712,
+"id": 710,
 "dos_manos": false
 },
 {
@@ -12530,7 +12497,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 713,
+"id": 711,
 "dos_manos": false
 },
 {
@@ -12547,7 +12514,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 714,
+"id": 712,
 "dos_manos": false
 },
 {
@@ -12564,7 +12531,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 715,
+"id": 713,
 "dos_manos": false
 },
 {
@@ -12581,7 +12548,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 716,
+"id": 714,
 "dos_manos": false
 },
 {
@@ -12598,7 +12565,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 717,
+"id": 715,
 "dos_manos": false
 },
 {
@@ -12615,7 +12582,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 718,
+"id": 716,
 "dos_manos": false
 },
 {
@@ -12632,7 +12599,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 719,
+"id": 717,
 "dos_manos": false
 },
 {
@@ -12649,7 +12616,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 720,
+"id": 718,
 "dos_manos": false
 },
 {
@@ -12664,7 +12631,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 721,
+"id": 719,
 "dos_manos": false
 },
 {
@@ -12681,7 +12648,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 722,
+"id": 720,
 "dos_manos": false
 },
 {
@@ -12698,7 +12665,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 723,
+"id": 721,
 "dos_manos": false
 },
 {
@@ -12715,7 +12682,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 724,
+"id": 722,
 "dos_manos": false
 },
 {
@@ -12732,7 +12699,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 725,
+"id": 723,
 "dos_manos": false
 },
 {
@@ -12749,7 +12716,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 726,
+"id": 724,
 "dos_manos": false
 },
 {
@@ -12766,7 +12733,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 727,
+"id": 725,
 "dos_manos": false
 },
 {
@@ -12783,7 +12750,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 728,
+"id": 726,
 "dos_manos": false
 },
 {
@@ -12798,7 +12765,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 729,
+"id": 727,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -12816,7 +12783,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 730,
+"id": 728,
 "dos_manos": false
 },
 {
@@ -12833,7 +12800,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 731,
+"id": 729,
 "dos_manos": false
 },
 {
@@ -12850,7 +12817,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 732,
+"id": 730,
 "dos_manos": false
 },
 {
@@ -12867,7 +12834,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 733,
+"id": 731,
 "dos_manos": false
 },
 {
@@ -12884,7 +12851,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 734,
+"id": 732,
 "dos_manos": false
 },
 {
@@ -12901,7 +12868,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 735,
+"id": 733,
 "dos_manos": false
 },
 {
@@ -12918,7 +12885,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 736,
+"id": 734,
 "dos_manos": false
 },
 {
@@ -12935,7 +12902,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 737,
+"id": 735,
 "dos_manos": false
 },
 {
@@ -12953,7 +12920,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 738,
+"id": 736,
 "dos_manos": false
 },
 {
@@ -12970,7 +12937,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 739,
+"id": 737,
 "dos_manos": false
 },
 {
@@ -12987,7 +12954,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 740,
+"id": 738,
 "dos_manos": false
 },
 {
@@ -13002,7 +12969,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 741,
+"id": 739,
 "dos_manos": false
 },
 {
@@ -13019,7 +12986,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 742,
+"id": 740,
 "dos_manos": false
 },
 {
@@ -13035,7 +13002,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 743,
+"id": 741,
 "dos_manos": false
 },
 {
@@ -13052,7 +13019,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 744,
+"id": 742,
 "dos_manos": false
 },
 {
@@ -13069,7 +13036,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 745,
+"id": 743,
 "dos_manos": false
 },
 {
@@ -13085,7 +13052,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 746,
+"id": 744,
 "dos_manos": false
 },
 {
@@ -13100,7 +13067,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 747,
+"id": 745,
 "dos_manos": false
 },
 {
@@ -13115,7 +13082,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 748,
+"id": 746,
 "dos_manos": false
 },
 {
@@ -13130,7 +13097,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 749,
+"id": 747,
 "dos_manos": false
 },
 {
@@ -13145,7 +13112,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 750,
+"id": 748,
 "dos_manos": false
 },
 {
@@ -13160,7 +13127,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 751,
+"id": 749,
 "dos_manos": false
 },
 {
@@ -13175,7 +13142,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 752,
+"id": 750,
 "dos_manos": false
 },
 {
@@ -13190,7 +13157,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 753,
+"id": 751,
 "dos_manos": false
 },
 {
@@ -13205,7 +13172,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 754,
+"id": 752,
 "dos_manos": false
 },
 {
@@ -13220,7 +13187,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 755,
+"id": 753,
 "dos_manos": false
 },
 {
@@ -13235,7 +13202,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 756,
+"id": 754,
 "dos_manos": false
 },
 {
@@ -13250,7 +13217,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 757,
+"id": 755,
 "dos_manos": false
 },
 {
@@ -13265,7 +13232,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 758,
+"id": 756,
 "dos_manos": false
 },
 {
@@ -13282,7 +13249,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 759,
+"id": 757,
 "dos_manos": false
 },
 {
@@ -13297,7 +13264,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 760,
+"id": 758,
 "dos_manos": false
 },
 {
@@ -13312,7 +13279,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 761,
+"id": 759,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -13331,7 +13298,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 762,
+"id": 760,
 "dos_manos": false
 },
 {
@@ -13346,7 +13313,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 763,
+"id": 761,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -13362,7 +13329,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 764,
+"id": 762,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -13378,7 +13345,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 765,
+"id": 763,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -13394,7 +13361,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 766,
+"id": 764,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -13410,7 +13377,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 767,
+"id": 765,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -13426,7 +13393,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 768,
+"id": 766,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -13442,7 +13409,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 769,
+"id": 767,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -13458,7 +13425,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 770,
+"id": 768,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -13477,7 +13444,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 771,
+"id": 769,
 "dos_manos": false
 },
 {
@@ -13492,7 +13459,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 772,
+"id": 770,
 "dos_manos": false
 },
 {
@@ -13510,7 +13477,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 773,
+"id": 771,
 "dos_manos": false
 },
 {
@@ -13527,7 +13494,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 774,
+"id": 772,
 "dos_manos": false
 },
 {
@@ -13544,7 +13511,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 775,
+"id": 773,
 "dos_manos": false
 },
 {
@@ -13559,7 +13526,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 776,
+"id": 774,
 "dos_manos": false
 },
 {
@@ -13574,9 +13541,24 @@
 "osm"
 ],
 "conflicto": null,
-"id": 777,
+"id": 775,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
+},
+{
+"lat": -36.9803649,
+"lon": -60.2854165,
+"maxspeed": 60,
+"direction": null,
+"road": "RP51 / Ruta Provincial 51 Eduardo Laporte",
+"sentidos": [],
+"rumbos": [],
+"fuentes": [
+"osm"
+],
+"conflicto": null,
+"id": 776,
+"dos_manos": false
 },
 {
 "lat": -36.9181326,
@@ -13592,7 +13574,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 778,
+"id": 777,
 "dos_manos": false
 },
 {
@@ -13610,7 +13592,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 779,
+"id": 778,
 "dos_manos": false
 },
 {
@@ -13627,7 +13609,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 780,
+"id": 779,
 "dos_manos": false
 },
 {
@@ -13642,7 +13624,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 781,
+"id": 780,
 "dos_manos": false
 },
 {
@@ -13657,7 +13639,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 782,
+"id": 781,
 "dos_manos": false
 },
 {
@@ -13674,7 +13656,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 783,
+"id": 782,
 "dos_manos": false
 },
 {
@@ -13691,7 +13673,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 784,
+"id": 783,
 "dos_manos": false
 },
 {
@@ -13708,7 +13690,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 785,
+"id": 784,
 "dos_manos": false
 },
 {
@@ -13725,7 +13707,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 786,
+"id": 785,
 "dos_manos": false
 },
 {
@@ -13742,7 +13724,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 787,
+"id": 786,
 "dos_manos": false
 },
 {
@@ -13759,7 +13741,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 788,
+"id": 787,
 "dos_manos": false
 },
 {
@@ -13776,7 +13758,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 789,
+"id": 788,
 "dos_manos": false
 },
 {
@@ -13793,7 +13775,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 790,
+"id": 789,
 "dos_manos": false
 },
 {
@@ -13810,7 +13792,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 791,
+"id": 790,
 "dos_manos": false
 },
 {
@@ -13825,7 +13807,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 792,
+"id": 791,
 "dos_manos": false
 },
 {
@@ -13840,7 +13822,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 793,
+"id": 792,
 "dos_manos": false
 },
 {
@@ -13855,7 +13837,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 794,
+"id": 793,
 "dos_manos": false
 },
 {
@@ -13873,7 +13855,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 795,
+"id": 794,
 "dos_manos": false
 },
 {
@@ -13890,7 +13872,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 796,
+"id": 795,
 "dos_manos": false
 },
 {
@@ -13907,7 +13889,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 797,
+"id": 796,
 "dos_manos": false
 },
 {
@@ -13922,7 +13904,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 798,
+"id": 797,
 "dos_manos": false
 },
 {
@@ -13939,7 +13921,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 799,
+"id": 798,
 "dos_manos": false
 },
 {
@@ -13956,7 +13938,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 800,
+"id": 799,
 "dos_manos": false
 },
 {
@@ -13973,7 +13955,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 801,
+"id": 800,
 "dos_manos": false
 },
 {
@@ -13989,7 +13971,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 802,
+"id": 801,
 "dos_manos": true
 },
 {
@@ -14004,7 +13986,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 803,
+"id": 802,
 "dos_manos": false
 },
 {
@@ -14019,7 +14001,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 804,
+"id": 803,
 "dos_manos": false
 },
 {
@@ -14034,7 +14016,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 805,
+"id": 804,
 "dos_manos": false
 },
 {
@@ -14049,7 +14031,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 806,
+"id": 805,
 "dos_manos": false
 },
 {
@@ -14066,7 +14048,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 807,
+"id": 806,
 "dos_manos": false
 },
 {
@@ -14081,7 +14063,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 808,
+"id": 807,
 "dos_manos": false
 },
 {
@@ -14096,7 +14078,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 809,
+"id": 808,
 "dos_manos": false
 },
 {
@@ -14111,7 +14093,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 810,
+"id": 809,
 "dos_manos": false
 },
 {
@@ -14126,7 +14108,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 811,
+"id": 810,
 "dos_manos": false
 },
 {
@@ -14141,7 +14123,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 812,
+"id": 811,
 "dos_manos": false
 },
 {
@@ -14156,7 +14138,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 813,
+"id": 812,
 "dos_manos": false
 },
 {
@@ -14171,7 +14153,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 814,
+"id": 813,
 "dos_manos": false
 },
 {
@@ -14186,7 +14168,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 815,
+"id": 814,
 "dos_manos": false
 },
 {
@@ -14201,7 +14183,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 816,
+"id": 815,
 "dos_manos": false
 },
 {
@@ -14219,7 +14201,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 817,
+"id": 816,
 "dos_manos": false
 },
 {
@@ -14237,7 +14219,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 818,
+"id": 817,
 "dos_manos": false
 },
 {
@@ -14252,7 +14234,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 819,
+"id": 818,
 "dos_manos": false
 },
 {
@@ -14269,7 +14251,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 820,
+"id": 819,
 "dos_manos": false
 },
 {
@@ -14284,7 +14266,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 821,
+"id": 820,
 "dos_manos": false
 },
 {
@@ -14299,7 +14281,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 822,
+"id": 821,
 "dos_manos": false
 },
 {
@@ -14314,7 +14296,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 823,
+"id": 822,
 "dos_manos": false
 },
 {
@@ -14331,7 +14313,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 824,
+"id": 823,
 "dos_manos": false
 },
 {
@@ -14346,7 +14328,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 825,
+"id": 824,
 "dos_manos": false
 },
 {
@@ -14364,7 +14346,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 826,
+"id": 825,
 "dos_manos": false
 },
 {
@@ -14379,7 +14361,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 827,
+"id": 826,
 "dos_manos": false
 },
 {
@@ -14396,7 +14378,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 828,
+"id": 827,
 "dos_manos": false
 },
 {
@@ -14414,7 +14396,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 829,
+"id": 828,
 "dos_manos": false
 },
 {
@@ -14429,7 +14411,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 830,
+"id": 829,
 "dos_manos": false
 },
 {
@@ -14444,7 +14426,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 831,
+"id": 830,
 "dos_manos": false
 },
 {
@@ -14461,7 +14443,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 832,
+"id": 831,
 "dos_manos": false
 },
 {
@@ -14478,7 +14460,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 833,
+"id": 832,
 "dos_manos": false
 },
 {
@@ -14493,7 +14475,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 834,
+"id": 833,
 "dos_manos": false
 },
 {
@@ -14508,7 +14490,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 835,
+"id": 834,
 "dos_manos": false
 },
 {
@@ -14523,7 +14505,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 836,
+"id": 835,
 "dos_manos": false
 },
 {
@@ -14538,7 +14520,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 837,
+"id": 836,
 "dos_manos": false
 },
 {
@@ -14555,7 +14537,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 838,
+"id": 837,
 "dos_manos": false
 },
 {
@@ -14573,7 +14555,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 839,
+"id": 838,
 "dos_manos": false
 },
 {
@@ -14591,7 +14573,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 840,
+"id": 839,
 "dos_manos": false
 },
 {
@@ -14606,7 +14588,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 841,
+"id": 840,
 "dos_manos": false
 },
 {
@@ -14623,7 +14605,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 842,
+"id": 841,
 "dos_manos": false
 },
 {
@@ -14642,7 +14624,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 843,
+"id": 842,
 "dos_manos": false
 },
 {
@@ -14660,7 +14642,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 844,
+"id": 843,
 "dos_manos": false
 },
 {
@@ -14675,7 +14657,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 845,
+"id": 844,
 "dos_manos": false
 },
 {
@@ -14690,7 +14672,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 846,
+"id": 845,
 "dos_manos": false
 },
 {
@@ -14705,7 +14687,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 847,
+"id": 846,
 "dos_manos": false
 },
 {
@@ -14720,7 +14702,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 848,
+"id": 847,
 "dos_manos": false
 },
 {
@@ -14735,7 +14717,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 849,
+"id": 848,
 "dos_manos": false
 },
 {
@@ -14750,7 +14732,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 850,
+"id": 849,
 "dos_manos": false
 },
 {
@@ -14768,7 +14750,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 851,
+"id": 850,
 "dos_manos": false
 },
 {
@@ -14785,7 +14767,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 852,
+"id": 851,
 "dos_manos": false
 },
 {
@@ -14800,7 +14782,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 853,
+"id": 852,
 "dos_manos": false
 },
 {
@@ -14815,7 +14797,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 854,
+"id": 853,
 "dos_manos": false
 },
 {
@@ -14830,7 +14812,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 855,
+"id": 854,
 "dos_manos": false
 },
 {
@@ -14847,7 +14829,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 856,
+"id": 855,
 "dos_manos": false
 },
 {
@@ -14862,7 +14844,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 857,
+"id": 856,
 "dos_manos": false
 },
 {
@@ -14877,7 +14859,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 858,
+"id": 857,
 "dos_manos": false
 },
 {
@@ -14892,7 +14874,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 859,
+"id": 858,
 "dos_manos": false
 },
 {
@@ -14910,7 +14892,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 860,
+"id": 859,
 "dos_manos": false
 },
 {
@@ -14928,7 +14910,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 861,
+"id": 860,
 "dos_manos": false
 },
 {
@@ -14945,7 +14927,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 862,
+"id": 861,
 "dos_manos": false
 },
 {
@@ -14963,7 +14945,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 863,
+"id": 862,
 "dos_manos": false
 },
 {
@@ -14978,7 +14960,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 864,
+"id": 863,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -14994,7 +14976,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 865,
+"id": 864,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -15010,7 +14992,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 866,
+"id": 865,
 "dos_manos": false
 },
 {
@@ -15025,7 +15007,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 867,
+"id": 866,
 "dos_manos": false
 },
 {
@@ -15040,7 +15022,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 868,
+"id": 867,
 "dos_manos": false
 },
 {
@@ -15055,7 +15037,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 869,
+"id": 868,
 "dos_manos": false
 },
 {
@@ -15070,7 +15052,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 870,
+"id": 869,
 "dos_manos": false
 },
 {
@@ -15087,7 +15069,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 871,
+"id": 870,
 "dos_manos": false
 },
 {
@@ -15104,7 +15086,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 872,
+"id": 871,
 "dos_manos": false
 },
 {
@@ -15119,7 +15101,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 873,
+"id": 872,
 "dos_manos": false
 },
 {
@@ -15136,7 +15118,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 874,
+"id": 873,
 "dos_manos": false
 },
 {
@@ -15151,7 +15133,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 875,
+"id": 874,
 "dos_manos": false
 },
 {
@@ -15168,7 +15150,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 876,
+"id": 875,
 "dos_manos": false
 },
 {
@@ -15186,7 +15168,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 877,
+"id": 876,
 "dos_manos": false
 },
 {
@@ -15203,7 +15185,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 878,
+"id": 877,
 "dos_manos": false
 },
 {
@@ -15220,7 +15202,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 879,
+"id": 878,
 "dos_manos": false
 },
 {
@@ -15237,7 +15219,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 880,
+"id": 879,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -15255,7 +15237,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 881,
+"id": 880,
 "dos_manos": false
 },
 {
@@ -15272,7 +15254,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 882,
+"id": 881,
 "dos_manos": false
 },
 {
@@ -15290,7 +15272,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 883,
+"id": 882,
 "dos_manos": false
 },
 {
@@ -15307,7 +15289,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 884,
+"id": 883,
 "dos_manos": false
 },
 {
@@ -15322,7 +15304,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 885,
+"id": 884,
 "dos_manos": false
 },
 {
@@ -15337,7 +15319,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 886,
+"id": 885,
 "dos_manos": false
 },
 {
@@ -15354,7 +15336,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 887,
+"id": 886,
 "dos_manos": false
 },
 {
@@ -15371,7 +15353,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 888,
+"id": 887,
 "dos_manos": false
 },
 {
@@ -15388,7 +15370,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 889,
+"id": 888,
 "dos_manos": false
 },
 {
@@ -15403,7 +15385,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 890,
+"id": 889,
 "dos_manos": false
 },
 {
@@ -15418,7 +15400,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 891,
+"id": 890,
 "dos_manos": false
 },
 {
@@ -15433,7 +15415,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 892,
+"id": 891,
 "dos_manos": false
 },
 {
@@ -15448,7 +15430,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 893,
+"id": 892,
 "dos_manos": false
 },
 {
@@ -15465,7 +15447,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 894,
+"id": 893,
 "dos_manos": false
 },
 {
@@ -15482,7 +15464,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 895,
+"id": 894,
 "dos_manos": false
 },
 {
@@ -15497,7 +15479,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 896,
+"id": 895,
 "dos_manos": false
 },
 {
@@ -15512,7 +15494,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 897,
+"id": 896,
 "dos_manos": false
 },
 {
@@ -15527,7 +15509,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 898,
+"id": 897,
 "dos_manos": false
 },
 {
@@ -15545,7 +15527,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 899,
+"id": 898,
 "dos_manos": false
 },
 {
@@ -15563,7 +15545,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 900,
+"id": 899,
 "dos_manos": false
 },
 {
@@ -15580,7 +15562,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 901,
+"id": 900,
 "dos_manos": false
 },
 {
@@ -15597,7 +15579,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 902,
+"id": 901,
 "dos_manos": false
 },
 {
@@ -15614,7 +15596,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 903,
+"id": 902,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -15632,7 +15614,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 904,
+"id": 903,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -15650,7 +15632,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 905,
+"id": 904,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -15668,7 +15650,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 906,
+"id": 905,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -15684,7 +15666,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 907,
+"id": 906,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -15703,7 +15685,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 908,
+"id": 907,
 "dos_manos": false
 },
 {
@@ -15721,7 +15703,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 909,
+"id": 908,
 "dos_manos": false
 },
 {
@@ -15739,7 +15721,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 910,
+"id": 909,
 "dos_manos": false
 },
 {
@@ -15756,7 +15738,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 911,
+"id": 910,
 "dos_manos": false
 },
 {
@@ -15771,7 +15753,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 912,
+"id": 911,
 "dos_manos": false
 },
 {
@@ -15788,7 +15770,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 913,
+"id": 912,
 "dos_manos": false
 },
 {
@@ -15805,7 +15787,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 914,
+"id": 913,
 "dos_manos": false
 },
 {
@@ -15822,7 +15804,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 915,
+"id": 914,
 "dos_manos": false
 },
 {
@@ -15837,7 +15819,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 916,
+"id": 915,
 "dos_manos": false
 },
 {
@@ -15854,7 +15836,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 917,
+"id": 916,
 "dos_manos": false
 },
 {
@@ -15871,7 +15853,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 918,
+"id": 917,
 "dos_manos": false
 },
 {
@@ -15888,7 +15870,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 919,
+"id": 918,
 "dos_manos": false
 },
 {
@@ -15905,7 +15887,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 920,
+"id": 919,
 "dos_manos": false
 },
 {
@@ -15923,7 +15905,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 921,
+"id": 920,
 "dos_manos": false
 },
 {
@@ -15938,7 +15920,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 922,
+"id": 921,
 "dos_manos": false
 },
 {
@@ -15953,7 +15935,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 923,
+"id": 922,
 "dos_manos": false
 },
 {
@@ -15968,7 +15950,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 924,
+"id": 923,
 "dos_manos": false
 },
 {
@@ -15983,7 +15965,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 925,
+"id": 924,
 "dos_manos": false
 },
 {
@@ -16000,7 +15982,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 926,
+"id": 925,
 "dos_manos": false
 },
 {
@@ -16017,7 +15999,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 927,
+"id": 926,
 "dos_manos": false
 },
 {
@@ -16032,7 +16014,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 928,
+"id": 927,
 "dos_manos": false
 },
 {
@@ -16047,7 +16029,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 929,
+"id": 928,
 "dos_manos": false
 },
 {
@@ -16064,7 +16046,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 930,
+"id": 929,
 "dos_manos": false
 },
 {
@@ -16081,7 +16063,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 931,
+"id": 930,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -16097,7 +16079,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 932,
+"id": 931,
 "dos_manos": false
 },
 {
@@ -16114,7 +16096,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 933,
+"id": 932,
 "dos_manos": false
 },
 {
@@ -16131,7 +16113,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 934,
+"id": 933,
 "dos_manos": false
 },
 {
@@ -16146,7 +16128,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 935,
+"id": 934,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -16162,7 +16144,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 936,
+"id": 935,
 "dos_manos": false
 },
 {
@@ -16179,7 +16161,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 937,
+"id": 936,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -16197,7 +16179,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 938,
+"id": 937,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -16215,7 +16197,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 939,
+"id": 938,
 "dos_manos": false
 },
 {
@@ -16232,7 +16214,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 940,
+"id": 939,
 "dos_manos": false
 },
 {
@@ -16249,7 +16231,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 941,
+"id": 940,
 "dos_manos": false
 },
 {
@@ -16264,7 +16246,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 942,
+"id": 941,
 "dos_manos": false
 },
 {
@@ -16282,7 +16264,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 943,
+"id": 942,
 "dos_manos": false
 },
 {
@@ -16297,7 +16279,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 944,
+"id": 943,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -16313,7 +16295,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 945,
+"id": 944,
 "dos_manos": false
 },
 {
@@ -16328,7 +16310,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 946,
+"id": 945,
 "dos_manos": false
 },
 {
@@ -16345,7 +16327,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 947,
+"id": 946,
 "dos_manos": false
 },
 {
@@ -16360,7 +16342,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 948,
+"id": 947,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -16380,7 +16362,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 949,
+"id": 948,
 "dos_manos": false
 },
 {
@@ -16397,7 +16379,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 950,
+"id": 949,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -16416,7 +16398,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 951,
+"id": 950,
 "dos_manos": false
 },
 {
@@ -16431,7 +16413,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 952,
+"id": 951,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -16447,7 +16429,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 953,
+"id": 952,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -16463,7 +16445,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 954,
+"id": 953,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -16481,7 +16463,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 955,
+"id": 954,
 "dos_manos": false
 },
 {
@@ -16498,7 +16480,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 956,
+"id": 955,
 "dos_manos": false
 },
 {
@@ -16516,7 +16498,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 957,
+"id": 956,
 "dos_manos": false
 },
 {
@@ -16534,7 +16516,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 958,
+"id": 957,
 "dos_manos": false
 },
 {
@@ -16552,7 +16534,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 959,
+"id": 958,
 "dos_manos": false
 },
 {
@@ -16570,7 +16552,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 960,
+"id": 959,
 "dos_manos": false
 },
 {
@@ -16587,7 +16569,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 961,
+"id": 960,
 "dos_manos": false
 },
 {
@@ -16604,7 +16586,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 962,
+"id": 961,
 "dos_manos": false
 },
 {
@@ -16622,7 +16604,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 963,
+"id": 962,
 "dos_manos": false
 },
 {
@@ -16639,7 +16621,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 964,
+"id": 963,
 "dos_manos": false
 },
 {
@@ -16657,7 +16639,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 965,
+"id": 964,
 "dos_manos": false
 },
 {
@@ -16674,7 +16656,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 966,
+"id": 965,
 "dos_manos": false
 },
 {
@@ -16689,7 +16671,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 967,
+"id": 966,
 "dos_manos": false
 },
 {
@@ -16708,7 +16690,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 968,
+"id": 967,
 "dos_manos": false
 },
 {
@@ -16725,7 +16707,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 969,
+"id": 968,
 "dos_manos": false
 },
 {
@@ -16742,7 +16724,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 970,
+"id": 969,
 "dos_manos": false
 },
 {
@@ -16761,7 +16743,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 971,
+"id": 970,
 "dos_manos": false
 },
 {
@@ -16779,7 +16761,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 972,
+"id": 971,
 "dos_manos": false
 },
 {
@@ -16797,7 +16779,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 973,
+"id": 972,
 "dos_manos": false
 },
 {
@@ -16814,7 +16796,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 974,
+"id": 973,
 "dos_manos": false
 },
 {
@@ -16832,7 +16814,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 975,
+"id": 974,
 "dos_manos": false
 },
 {
@@ -16849,7 +16831,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 976,
+"id": 975,
 "dos_manos": false
 },
 {
@@ -16868,7 +16850,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 977,
+"id": 976,
 "dos_manos": false
 },
 {
@@ -16887,7 +16869,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 978,
+"id": 977,
 "dos_manos": false
 },
 {
@@ -16905,7 +16887,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 979,
+"id": 978,
 "dos_manos": false
 },
 {
@@ -16922,7 +16904,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 980,
+"id": 979,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -16941,7 +16923,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 981,
+"id": 980,
 "dos_manos": false
 },
 {
@@ -16959,7 +16941,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 982,
+"id": 981,
 "dos_manos": false
 },
 {
@@ -16977,7 +16959,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 983,
+"id": 982,
 "dos_manos": false
 },
 {
@@ -16994,7 +16976,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 984,
+"id": 983,
 "dos_manos": false
 },
 {
@@ -17012,7 +16994,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 985,
+"id": 984,
 "dos_manos": false
 },
 {
@@ -17029,7 +17011,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 986,
+"id": 985,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17047,7 +17029,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 987,
+"id": 986,
 "dos_manos": false
 },
 {
@@ -17062,7 +17044,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 988,
+"id": 987,
 "dos_manos": false
 },
 {
@@ -17080,7 +17062,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 989,
+"id": 988,
 "dos_manos": false
 },
 {
@@ -17098,7 +17080,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 990,
+"id": 989,
 "dos_manos": false
 },
 {
@@ -17114,7 +17096,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 991,
+"id": 990,
 "dos_manos": false
 },
 {
@@ -17131,7 +17113,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 992,
+"id": 991,
 "dos_manos": false
 },
 {
@@ -17146,7 +17128,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 993,
+"id": 992,
 "dos_manos": false
 },
 {
@@ -17163,7 +17145,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 994,
+"id": 993,
 "dos_manos": false
 },
 {
@@ -17178,7 +17160,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 995,
+"id": 994,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17197,7 +17179,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 996,
+"id": 995,
 "dos_manos": false
 },
 {
@@ -17212,7 +17194,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 997,
+"id": 996,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17230,7 +17212,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 998,
+"id": 997,
 "dos_manos": false
 },
 {
@@ -17248,7 +17230,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 999,
+"id": 998,
 "dos_manos": false
 },
 {
@@ -17266,7 +17248,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1000,
+"id": 999,
 "dos_manos": false
 },
 {
@@ -17283,7 +17265,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1001,
+"id": 1000,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17299,7 +17281,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1002,
+"id": 1001,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17315,7 +17297,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1003,
+"id": 1002,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17333,7 +17315,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1004,
+"id": 1003,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17351,7 +17333,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1005,
+"id": 1004,
 "dos_manos": false
 },
 {
@@ -17368,7 +17350,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1006,
+"id": 1005,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17388,7 +17370,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1007,
+"id": 1006,
 "dos_manos": false
 },
 {
@@ -17405,7 +17387,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1008,
+"id": 1007,
 "dos_manos": false
 },
 {
@@ -17422,7 +17404,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1009,
+"id": 1008,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17441,7 +17423,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1010,
+"id": 1009,
 "dos_manos": false
 },
 {
@@ -17456,7 +17438,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1011,
+"id": 1010,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17475,7 +17457,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1012,
+"id": 1011,
 "dos_manos": false
 },
 {
@@ -17493,7 +17475,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1013,
+"id": 1012,
 "dos_manos": false
 },
 {
@@ -17511,7 +17493,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1014,
+"id": 1013,
 "dos_manos": false
 },
 {
@@ -17528,7 +17510,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1015,
+"id": 1014,
 "dos_manos": false
 },
 {
@@ -17546,7 +17528,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1016,
+"id": 1015,
 "dos_manos": false
 },
 {
@@ -17564,7 +17546,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1017,
+"id": 1016,
 "dos_manos": false
 },
 {
@@ -17581,7 +17563,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1018,
+"id": 1017,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17600,7 +17582,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1019,
+"id": 1018,
 "dos_manos": false
 },
 {
@@ -17617,7 +17599,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1020,
+"id": 1019,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17635,7 +17617,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1021,
+"id": 1020,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17653,7 +17635,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1022,
+"id": 1021,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17671,7 +17653,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1023,
+"id": 1022,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17690,7 +17672,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1024,
+"id": 1023,
 "dos_manos": false
 },
 {
@@ -17708,7 +17690,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1025,
+"id": 1024,
 "dos_manos": false
 },
 {
@@ -17725,7 +17707,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1026,
+"id": 1025,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17745,7 +17727,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1027,
+"id": 1026,
 "dos_manos": false
 },
 {
@@ -17762,7 +17744,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1028,
+"id": 1027,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17780,7 +17762,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1029,
+"id": 1028,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17799,7 +17781,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1030,
+"id": 1029,
 "dos_manos": false
 },
 {
@@ -17817,7 +17799,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1031,
+"id": 1030,
 "dos_manos": false
 },
 {
@@ -17835,7 +17817,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1032,
+"id": 1031,
 "dos_manos": false
 },
 {
@@ -17852,7 +17834,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1033,
+"id": 1032,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17871,7 +17853,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1034,
+"id": 1033,
 "dos_manos": false
 },
 {
@@ -17888,7 +17870,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1035,
+"id": 1034,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17906,7 +17888,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1036,
+"id": 1035,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17924,7 +17906,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1037,
+"id": 1036,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17942,7 +17924,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1038,
+"id": 1037,
 "dos_manos": false
 },
 {
@@ -17959,7 +17941,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1039,
+"id": 1038,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17977,7 +17959,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1040,
+"id": 1039,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -17995,7 +17977,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1041,
+"id": 1040,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18014,7 +17996,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1042,
+"id": 1041,
 "dos_manos": false
 },
 {
@@ -18031,7 +18013,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1043,
+"id": 1042,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18049,7 +18031,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1044,
+"id": 1043,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18067,7 +18049,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1045,
+"id": 1044,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18086,7 +18068,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1046,
+"id": 1045,
 "dos_manos": false
 },
 {
@@ -18104,7 +18086,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1047,
+"id": 1046,
 "dos_manos": false
 },
 {
@@ -18121,7 +18103,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1048,
+"id": 1047,
 "dos_manos": false
 },
 {
@@ -18139,7 +18121,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1049,
+"id": 1048,
 "dos_manos": false
 },
 {
@@ -18157,7 +18139,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1050,
+"id": 1049,
 "dos_manos": false
 },
 {
@@ -18175,7 +18157,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1051,
+"id": 1050,
 "dos_manos": false
 },
 {
@@ -18190,7 +18172,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1052,
+"id": 1051,
 "dos_manos": false
 },
 {
@@ -18207,7 +18189,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1053,
+"id": 1052,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18225,7 +18207,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1054,
+"id": 1053,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18244,7 +18226,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1055,
+"id": 1054,
 "dos_manos": false
 },
 {
@@ -18262,7 +18244,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1056,
+"id": 1055,
 "dos_manos": false
 },
 {
@@ -18280,7 +18262,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1057,
+"id": 1056,
 "dos_manos": false
 },
 {
@@ -18298,7 +18280,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1058,
+"id": 1057,
 "dos_manos": false
 },
 {
@@ -18316,7 +18298,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1059,
+"id": 1058,
 "dos_manos": false
 },
 {
@@ -18333,7 +18315,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1060,
+"id": 1059,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18351,7 +18333,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1061,
+"id": 1060,
 "dos_manos": false
 },
 {
@@ -18370,7 +18352,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1062,
+"id": 1061,
 "dos_manos": false
 },
 {
@@ -18387,7 +18369,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1063,
+"id": 1062,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18405,7 +18387,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1064,
+"id": 1063,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18423,7 +18405,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1065,
+"id": 1064,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18441,7 +18423,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1066,
+"id": 1065,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18459,7 +18441,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1067,
+"id": 1066,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18477,7 +18459,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1068,
+"id": 1067,
 "dos_manos": false
 },
 {
@@ -18494,7 +18476,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1069,
+"id": 1068,
 "dos_manos": false
 },
 {
@@ -18512,7 +18494,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1070,
+"id": 1069,
 "dos_manos": false
 },
 {
@@ -18529,7 +18511,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1071,
+"id": 1070,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18547,7 +18529,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1072,
+"id": 1071,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18565,7 +18547,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1073,
+"id": 1072,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18583,7 +18565,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1074,
+"id": 1073,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18601,7 +18583,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1075,
+"id": 1074,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18619,7 +18601,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1076,
+"id": 1075,
 "dos_manos": false
 },
 {
@@ -18634,7 +18616,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1077,
+"id": 1076,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18650,7 +18632,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1078,
+"id": 1077,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18666,7 +18648,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1079,
+"id": 1078,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18682,7 +18664,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1080,
+"id": 1079,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18698,7 +18680,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1081,
+"id": 1080,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18716,7 +18698,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1082,
+"id": 1081,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18732,7 +18714,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1083,
+"id": 1082,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18750,7 +18732,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1084,
+"id": 1083,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18768,7 +18750,7 @@
 "osm"
 ],
 "conflicto": null,
-"id": 1085,
+"id": 1084,
 "dos_manos": false,
 "maxspeed_origen": "velocidad de la vía en OSM"
 },
@@ -18782,6 +18764,24 @@
 "rumbos": [
 258,
 78
+],
+"fuentes": [
+"osm"
+],
+"conflicto": null,
+"id": 1085,
+"dos_manos": false
+},
+{
+"lat": -34.4833407,
+"lon": -58.6824458,
+"maxspeed": 60,
+"direction": "60",
+"road": "RP24 / Avenida del Sesquicentenario",
+"sentidos": [],
+"rumbos": [
+59,
+239
 ],
 "fuentes": [
 "osm"
