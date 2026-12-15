@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-11-09T17:59:08Z",
+    "timestamp_osm_base": "2026-12-15T04:13:17Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -171,8 +171,8 @@
 {
   "type": "node",
   "id": 180474730,
-  "lat": -34.5935026,
-  "lon": -58.3738114,
+  "lat": -34.5935635,
+  "lon": -58.3738671,
   "tags": {
     "enforcement": "traffic_signals",
     "highway": "traffic_signals"
@@ -232,8 +232,8 @@
 {
   "type": "node",
   "id": 194139380,
-  "lat": -34.6182719,
-  "lon": -58.4284697,
+  "lat": -34.6182818,
+  "lon": -58.4285482,
   "tags": {
     "enforcement": "traffic_signals",
     "highway": "traffic_signals"
@@ -1662,18 +1662,8 @@
 {
   "type": "node",
   "id": 2203161961,
-  "lat": -34.3828490,
-  "lon": -59.1229192,
-  "tags": {
-    "enforcement": "traffic_signals",
-    "highway": "traffic_signals"
-  }
-},
-{
-  "type": "node",
-  "id": 2305874078,
-  "lat": -34.5936485,
-  "lon": -58.3739140,
+  "lat": -34.3828072,
+  "lon": -59.1229550,
   "tags": {
     "enforcement": "traffic_signals",
     "highway": "traffic_signals"
@@ -19967,8 +19957,8 @@
 {
   "type": "node",
   "id": 194139380,
-  "lat": -34.6182719,
-  "lon": -58.4284697
+  "lat": -34.6182818,
+  "lon": -58.4285482
 },
 {
   "type": "node",
@@ -20015,8 +20005,8 @@
 {
   "type": "node",
   "id": 1422573881,
-  "lat": -34.6052656,
-  "lon": -58.4385549
+  "lat": -34.6052557,
+  "lon": -58.4385629
 },
 {
   "type": "node",
@@ -20441,8 +20431,8 @@
 {
   "type": "node",
   "id": 180474730,
-  "lat": -34.5935026,
-  "lon": -58.3738114
+  "lat": -34.5935635,
+  "lon": -58.3738671
 },
 {
   "type": "node",

@@ -1617,8 +1617,8 @@
 "rumbo": 201
 },
 {
-"lat": -38.066788,
-"lon": -57.54768,
+"lat": -38.0667946,
+"lon": -57.5476818,
 "maxspeed": 60,
 "direction": null,
 "road": "RP11 / Avenida de los Trabajadores",
@@ -1984,7 +1984,7 @@
 "lon": -68.8532812,
 "maxspeed": 40,
 "direction": null,
-"road": "Julio Argentino Roca",
+"road": "Presidente Julio Argentino Roca",
 "source": "osm",
 "osm_id": 8124711057,
 "notes": null,
@@ -5691,7 +5691,7 @@
 "lon": -58.7657295,
 "maxspeed": 100,
 "direction": null,
-"road": "RP20;RP41 / Ruta Provincial 41 Gobernador Manuel Dorrego",
+"road": "RP41 / Ruta Provincial 41 Gobernador Manuel Dorrego",
 "source": "osm",
 "osm_id": 6250085259,
 "notes": null,
@@ -6193,8 +6193,8 @@
 "rumbo": null
 },
 {
-"lat": -34.3833219,
-"lon": -59.1229329,
+"lat": -34.3833321,
+"lon": -59.1229638,
 "maxspeed": 40,
 "direction": null,
 "road": "RP47 / Ruta Provincial 47",
@@ -6765,8 +6765,8 @@
 "rumbo": null
 },
 {
-"lat": -35.5110616,
-"lon": -58.3563448,
+"lat": -35.511039,
+"lon": -58.356391,
 "maxspeed": 60,
 "direction": null,
 "road": "RP29 / Ruta Provincial 29 Gobernador Domingo Alfredo Mercante",
@@ -6776,8 +6776,8 @@
 "rumbo": null
 },
 {
-"lat": -35.5055293,
-"lon": -58.3531478,
+"lat": -35.5054804,
+"lon": -58.3531663,
 "maxspeed": 60,
 "direction": null,
 "road": "RP29 / Ruta Provincial 29 Gobernador Domingo Alfredo Mercante",
@@ -11979,6 +11979,17 @@
 "rumbo": null
 },
 {
+"lat": -34.8939165,
+"lon": -56.1443538,
+"maxspeed": 45,
+"direction": null,
+"road": "Avenida Luis Alberto de Herrera",
+"source": "osm",
+"osm_id": 14413343263,
+"notes": null,
+"rumbo": 152
+},
+{
 "lat": -34.8854485,
 "lon": -56.1392409,
 "maxspeed": 60,
@@ -14938,6 +14949,17 @@
 "rumbo": 135
 },
 {
+"lat": -27.2997105,
+"lon": -59.1117217,
+"maxspeed": null,
+"direction": null,
+"road": "RN16 / Ruta Nacional 16",
+"source": "osm",
+"osm_id": 14424071156,
+"notes": "vel. de la vía: 110",
+"rumbo": null
+},
+{
 "lat": -27.3131321,
 "lon": -58.9962034,
 "maxspeed": 60,
@@ -15004,8 +15026,19 @@
 "rumbo": null
 },
 {
-"lat": -27.3681945,
-"lon": -58.4096059,
+"lat": -27.3773311,
+"lon": -58.5089214,
+"maxspeed": null,
+"direction": null,
+"road": "RN12 / Ruta Nacional 12",
+"source": "osm",
+"osm_id": 14413571049,
+"notes": "vel. de la vía: 80",
+"rumbo": null
+},
+{
+"lat": -27.3681458,
+"lon": -58.4096242,
 "maxspeed": null,
 "direction": null,
 "road": "RN12 / Ruta Nacional 12",
@@ -18295,7 +18328,7 @@
 {
 "lat": -26.5955649,
 "lon": -53.5138932,
-"maxspeed": 60,
+"maxspeed": 40,
 "direction": null,
 "road": "BR-163 / Rodovia Prefeito Genésio Pasinato",
 "source": "osm",
@@ -18329,7 +18362,7 @@
 "lat": -26.3160092,
 "lon": -53.5490069,
 "maxspeed": 60,
-"direction": null,
+"direction": "backward",
 "road": "BR-163 / Rodovia Prefeito Genésio Pasinato",
 "source": "osm",
 "osm_id": 7080307038,

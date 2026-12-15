@@ -550,10 +550,9 @@
 {
 "lat": -34.5936973,
 "lon": -58.3735576,
-"rumbo": 318,
+"rumbo": 314,
 "nombre": "Radar Av. Leando N. Alem Y San Martin",
 "fuentes": [
-"osm_nodo",
 "osm_radar_de_luz_roja",
 "osm_relacion"
 ],
@@ -607,7 +606,7 @@
 {
 "lat": -34.6055449,
 "lon": -58.4391702,
-"rumbo": 242,
+"rumbo": 241,
 "nombre": "Radar Av. Angel Gallardo y Marechal",
 "fuentes": [
 "osm_radar_de_luz_roja",
@@ -5422,8 +5421,8 @@
 "id": 100497
 },
 {
-"lat": -34.382849,
-"lon": -59.1229192,
+"lat": -34.3828072,
+"lon": -59.122955,
 "rumbo": null,
 "nombre": null,
 "fuentes": [

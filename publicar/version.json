@@ -1,11 +1,11 @@
 {
- "fecha": "2026-12-07",
- "revisado": "2026-12-07",
- "velocidad": 1812,
+ "fecha": "2026-12-15",
+ "revisado": "2026-12-15",
+ "velocidad": 1813,
  "semaforos": 666,
  "fuentes": {
-  "OpenStreetMap": "FALLÓ, se usa la versión anterior (Overpass no respondió: Expecting value: line 1 column 1 (char 0))",
-  "Provincia": "665 equipos",
+  "OpenStreetMap": "1683 cámaras de velocidad",
+  "Provincia": "FALLÓ, se usa la versión anterior (vinieron 0 registros (se esperaban al menos 300); no se pisa la base)",
   "Ciudad": "319 cámaras",
   "ANSV": "335 radares",
   "Postes kilométricos": "FALLÓ, se usa la versión anterior (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>)"

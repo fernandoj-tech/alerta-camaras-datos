@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-11-23T19:35:50Z",
+    "timestamp_osm_base": "2026-12-15T04:12:19Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -8343,8 +8343,8 @@
 {
   "type": "node",
   "id": 1185490474,
-  "lat": -38.0667880,
-  "lon": -57.5476800,
+  "lat": -38.0667946,
+  "lon": -57.5476818,
   "tags": {
     "highway": "speed_camera",
     "maxspeed": "60"
@@ -10962,12 +10962,13 @@
   "type": "way",
   "id": 227777481,
   "tags": {
+    "alt_name": "Roca",
     "cycleway:right": "track",
     "highway": "secondary",
     "lanes": "2",
     "lit": "yes",
     "maxspeed": "40",
-    "name": "Julio Argentino Roca",
+    "name": "Presidente Julio Argentino Roca",
     "oneway": "yes",
     "surface": "asphalt"
   }
@@ -29845,7 +29846,7 @@
     "maxspeed": "110",
     "name": "Ruta Provincial 41 Gobernador Manuel Dorrego",
     "oneway": "no",
-    "ref": "RP20;RP41",
+    "ref": "RP41",
     "surface": "asphalt"
   }
 },
@@ -31586,18 +31587,10 @@
 {
   "type": "node",
   "id": 5523515740,
-  "lat": -34.3833219,
-  "lon": -59.1229329,
+  "lat": -34.3833321,
+  "lon": -59.1229638,
   "tags": {
     "highway": "speed_camera",
-    "maxspeed": "40"
-  }
-},
-{
-  "type": "way",
-  "id": 305874538,
-  "tags": {
-    "highway": "residential",
     "maxspeed": "40"
   }
 },
@@ -33808,8 +33801,8 @@
 {
   "type": "node",
   "id": 6005787011,
-  "lat": -35.5110616,
-  "lon": -58.3563448,
+  "lat": -35.5110390,
+  "lon": -58.3563910,
   "tags": {
     "highway": "speed_camera",
     "maxspeed": "60"
@@ -33831,6 +33824,17 @@
 },
 {
   "type": "way",
+  "id": 784655169,
+  "tags": {
+    "highway": "primary",
+    "name": "Ruta Provincial 29 Gobernador Domingo Alfredo Mercante",
+    "oneway": "yes",
+    "ref": "RP29",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
   "id": 795458592,
   "tags": {
     "highway": "primary",
@@ -33843,10 +33847,23 @@
   }
 },
 {
+  "type": "way",
+  "id": 1284417341,
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Ruta Provincial 29 Gobernador Domingo Alfredo Mercante",
+    "oneway": "yes",
+    "ref": "RP29",
+    "surface": "asphalt"
+  }
+},
+{
   "type": "node",
   "id": 6005787012,
-  "lat": -35.5055293,
-  "lon": -58.3531478,
+  "lat": -35.5054804,
+  "lon": -58.3531663,
   "tags": {
     "highway": "speed_camera",
     "maxspeed": "60"
@@ -41115,21 +41132,6 @@
 },
 {
   "type": "way",
-  "id": 28291761,
-  "tags": {
-    "cycleway:both": "no",
-    "highway": "primary",
-    "lanes": "2",
-    "maxspeed": "60",
-    "name": "Avenida Hipólito Yrigoyen",
-    "oneway": "yes",
-    "ref": "063-04",
-    "sidewalk": "right",
-    "surface": "concrete"
-  }
-},
-{
-  "type": "way",
   "id": 28291764,
   "tags": {
     "bridge": "yes",
@@ -41198,6 +41200,21 @@
     "name": "Avenida Hipólito Yrigoyen",
     "oneway": "yes",
     "parking:both": "no",
+    "ref": "063-04",
+    "sidewalk": "right",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1587253175,
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Avenida Hipólito Yrigoyen",
+    "oneway": "yes",
     "ref": "063-04",
     "sidewalk": "right",
     "surface": "concrete"
@@ -41257,21 +41274,6 @@
 },
 {
   "type": "way",
-  "id": 28291761,
-  "tags": {
-    "cycleway:both": "no",
-    "highway": "primary",
-    "lanes": "2",
-    "maxspeed": "60",
-    "name": "Avenida Hipólito Yrigoyen",
-    "oneway": "yes",
-    "ref": "063-04",
-    "sidewalk": "right",
-    "surface": "concrete"
-  }
-},
-{
-  "type": "way",
   "id": 28291764,
   "tags": {
     "bridge": "yes",
@@ -41340,6 +41342,21 @@
     "name": "Avenida Hipólito Yrigoyen",
     "oneway": "yes",
     "parking:both": "no",
+    "ref": "063-04",
+    "sidewalk": "right",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 1587253175,
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "maxspeed": "60",
+    "name": "Avenida Hipólito Yrigoyen",
+    "oneway": "yes",
     "ref": "063-04",
     "sidewalk": "right",
     "surface": "concrete"
@@ -45792,7 +45809,7 @@
   "id": 20280363,
   "tags": {
     "highway": "secondary",
-    "lanes": "2",
+    "lanes": "1",
     "maxspeed": "60",
     "name": "Avenida José María Moreno",
     "oneway": "yes",
@@ -45805,21 +45822,28 @@
   "type": "way",
   "id": 47104786,
   "tags": {
+    "access:lanes": "yes|yes|yes|no|no",
+    "bus:lanes": "|||designated|designated",
     "highway": "primary",
-    "lanes": "4",
+    "lanes": "5",
+    "lit": "yes",
     "maxspeed": "60",
     "name": "Avenida Rivadavia",
+    "name:etymology:wikidata": "Q188891",
     "oneway": "yes",
-    "parking:both": "lane",
-    "parking:both:orientation": "parallel",
+    "parking:right": "no",
     "sidewalk": "both",
-    "surface": "asphalt"
+    "surface": "paved",
+    "surface:lanes": "asphalt|asphalt|asphalt|concrete|concrete"
   }
 },
 {
   "type": "way",
   "id": 93250296,
   "tags": {
+    "access:lanes:forward": "no|yes",
+    "bus:lanes:backward": "yes|yes",
+    "bus:lanes:forward": "designated|no",
     "highway": "secondary",
     "lanes": "4",
     "maxspeed": "60",
@@ -45828,6 +45852,7 @@
     "parking:both": "no",
     "sidewalk": "both",
     "surface": "asphalt",
+    "turn:lanes:forward": "through|through;right",
     "wikidata": "Q5713278",
     "wikipedia": "es:Avenida Acoyte"
   }
@@ -45836,16 +45861,21 @@
   "type": "way",
   "id": 532236876,
   "tags": {
+    "access:lanes": "yes|yes|yes|destination|destination",
+    "bus:lanes": "|||designated|designated",
     "hazard": "school_zone",
     "highway": "primary",
-    "lanes": "4",
+    "lanes": "5",
+    "lit": "yes",
     "maxspeed": "60",
     "name": "Avenida Rivadavia",
+    "name:etymology:wikidata": "Q188891",
     "oneway": "yes",
-    "parking:both": "lane",
-    "parking:both:orientation": "parallel",
+    "parking:right": "no",
     "sidewalk": "both",
-    "surface": "asphalt"
+    "surface": "paved",
+    "surface:lanes": "asphalt|asphalt|asphalt|concrete|concrete",
+    "turn:lanes": "left;through|through|through|through;right|through;right"
   }
 },
 {
@@ -46285,6 +46315,55 @@
 },
 {
   "type": "way",
+  "id": 21543943,
+  "tags": {
+    "alt_name": "República Bolivariana de Venezuela",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "lit": "yes",
+    "maxspeed": "40",
+    "name": "Venezuela",
+    "oneway": "yes",
+    "parking:both": "lane",
+    "parking:both:orientation": "parallel",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 131270015,
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Avenida La Plata",
+    "oneway": "yes",
+    "parking:both": "no",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 226332909,
+  "tags": {
+    "highway": "secondary",
+    "lit": "yes",
+    "maxspeed": "60",
+    "name": "Avenida La Plata",
+    "oneway": "no",
+    "sidewalk": "both",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
   "id": 288729083,
   "tags": {
     "highway": "tertiary",
@@ -46302,42 +46381,10 @@
 },
 {
   "type": "way",
-  "id": 768419140,
-  "tags": {
-    "highway": "secondary",
-    "lanes": "3",
-    "lit": "yes",
-    "maxspeed": "60",
-    "name": "Avenida La Plata",
-    "oneway": "yes",
-    "parking:left": "no",
-    "parking:right": "lane",
-    "parking:right:orientation": "parallel",
-    "sidewalk": "right",
-    "surface": "asphalt"
-  }
-},
-{
-  "type": "way",
-  "id": 768419141,
-  "tags": {
-    "highway": "tertiary",
-    "lane_markings": "no",
-    "lit": "yes",
-    "maxspeed": "40",
-    "name": "Rosario",
-    "oneway": "yes",
-    "sidewalk": "both",
-    "smoothness": "excellent",
-    "surface": "asphalt"
-  }
-},
-{
-  "type": "way",
   "id": 768419143,
   "tags": {
     "highway": "secondary",
-    "lanes": "3",
+    "lanes": "2",
     "lit": "yes",
     "maxspeed": "60",
     "name": "Avenida La Plata",
@@ -46510,7 +46557,8 @@
     "name": "Avenida Doctor Honorio Pueyrredón",
     "name:etymology:wikidata": "Q1627240",
     "oneway": "yes",
-    "parking:both": "no",
+    "parking:left": "no",
+    "parking:right": "lane",
     "sidewalk": "right",
     "sidewalk:right:surface": "paving_stones",
     "smoothness": "excellent",
@@ -46522,21 +46570,24 @@
   "type": "way",
   "id": 128828454,
   "tags": {
-    "cycleway:left": "separate",
-    "cycleway:right": "no",
+    "access:lanes": "no|yes|yes",
+    "bus:lanes": "designated|no|no",
     "highway": "secondary",
-    "lanes": "2",
+    "lanes": "3",
     "lit": "yes",
     "maxspeed": "60",
     "name": "Avenida Doctor Honorio Pueyrredón",
     "name:etymology:wikidata": "Q1627240",
     "oneway": "yes",
-    "parking:both": "no",
-    "sidewalk": "right",
+    "parking:left": "no",
+    "parking:right": "lane",
+    "parking:right:orientation": "parallel",
+    "sidewalk:left": "no",
+    "sidewalk:right": "yes",
     "sidewalk:right:surface": "paving_stones",
     "smoothness": "excellent",
-    "source:maxspeed": "sign",
-    "surface": "asphalt"
+    "surface": "paved",
+    "surface:lanes": "concrete|asphalt|asphalt"
   }
 },
 {
@@ -46569,6 +46620,19 @@
     "sidewalk:right:surface": "paving_stones",
     "smoothness": "excellent",
     "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1584687359,
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "maxspeed": "40",
+    "name": "Escalada de San Martín",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "sett"
   }
 },
 {
@@ -60315,6 +60379,7 @@
     "oneway": "no",
     "parking:both": "lane",
     "parking:both:orientation": "parallel",
+    "parking:right:restriction:conditional": "no_parking @ (Mo-Fr 07:00-20:00)",
     "short_name": "Ponce",
     "sidewalk": "both",
     "sidewalk:both:surface": "paving_stones",
@@ -61440,6 +61505,168 @@
     "sidewalk": "right",
     "source": "http://intgis.montevideo.gub.uy",
     "source:maxspeed": "http://monolitos.montevideo.gub.uy/resoluci.nsf/WEB/Numero/954-13",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "node",
+  "id": 14413343263,
+  "lat": -34.8939165,
+  "lon": -56.1443538,
+  "tags": {
+    "highway": "speed_camera",
+    "maxspeed": "45"
+  }
+},
+{
+  "type": "way",
+  "id": 78112092,
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "45",
+    "mvdgis:cod_nombre": "693",
+    "name": "Ayacucho",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "smoothness": "good",
+    "source": "http://intgis.montevideo.gub.uy",
+    "source:maxspeed": "http://monolitos.montevideo.gub.uy/resoluci.nsf/WEB/Numero/954-13",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 860870756,
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "45",
+    "mvdgis:cod_nombre": "693",
+    "name": "Ayacucho",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "smoothness": "good",
+    "source": "http://intgis.montevideo.gub.uy",
+    "source:maxspeed": "http://monolitos.montevideo.gub.uy/resoluci.nsf/WEB/Numero/954-13",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 860870757,
+  "tags": {
+    "cycleway:left": "separate",
+    "cycleway:right": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "45",
+    "mvdgis:cod_nombre": "3348",
+    "name": "Avenida Luis Alberto de Herrera",
+    "name:etymology:wikidata": "Q3776457",
+    "oneway": "yes",
+    "parking:both": "no",
+    "parking:both:restriction": "no_parking",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 891001688,
+  "tags": {
+    "cycleway:left": "separate",
+    "cycleway:right": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "45",
+    "mvdgis:cod_nombre": "3348",
+    "name": "Avenida Luis Alberto de Herrera",
+    "name:etymology:wikidata": "Q3776457",
+    "oneway": "yes",
+    "parking:both": "no",
+    "parking:both:restriction": "no_parking",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
+    "source": "http://intgis.montevideo.gub.uy",
+    "source:maxspeed": "http://monolitos.montevideo.gub.uy/resoluci.nsf/WEB/Numero/954-13",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 891001689,
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "residential",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "45",
+    "mvdgis:cod_nombre": "693",
+    "name": "Ayacucho",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "smoothness": "excellent",
+    "source": "http://intgis.montevideo.gub.uy",
+    "source:maxspeed": "http://monolitos.montevideo.gub.uy/resoluci.nsf/WEB/Numero/954-13",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 977670070,
+  "tags": {
+    "cycleway:left": "separate",
+    "cycleway:right": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "45",
+    "mvdgis:cod_nombre": "3348",
+    "name": "Avenida Luis Alberto de Herrera",
+    "name:etymology:wikidata": "Q3776457",
+    "oneway": "yes",
+    "parking:both": "no",
+    "parking:both:restriction": "no_parking",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
+    "source": "http://intgis.montevideo.gub.uy",
+    "source:maxspeed": "http://monolitos.montevideo.gub.uy/resoluci.nsf/WEB/Numero/954-13",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 977670073,
+  "tags": {
+    "cycleway:left": "separate",
+    "cycleway:right": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "45",
+    "mvdgis:cod_nombre": "3348",
+    "name": "Avenida Luis Alberto de Herrera",
+    "name:etymology:wikidata": "Q3776457",
+    "oneway": "yes",
+    "parking:both": "no",
+    "parking:both:restriction": "no_parking",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
     "surface": "concrete"
   }
 },
@@ -65022,7 +65249,7 @@
 },
 {
   "type": "way",
-  "id": 188291624,
+  "id": 1587305886,
   "tags": {
     "highway": "primary",
     "lanes": "2",
@@ -65031,14 +65258,13 @@
     "name": "Avenida de las Instrucciones",
     "oneway": "yes",
     "ref": "6",
-    "source": "http://intgis.montevideo.gub.uy",
     "source:maxspeed": "http://monolitos.montevideo.gub.uy/resoluci.nsf/WEB/Numero/954-13",
     "surface": "asphalt"
   }
 },
 {
   "type": "way",
-  "id": 1323703248,
+  "id": 1587305887,
   "tags": {
     "highway": "primary",
     "lanes": "2",
@@ -65047,7 +65273,6 @@
     "name": "Avenida de las Instrucciones",
     "oneway": "yes",
     "ref": "6",
-    "source": "http://intgis.montevideo.gub.uy",
     "source:maxspeed": "http://monolitos.montevideo.gub.uy/resoluci.nsf/WEB/Numero/954-13",
     "surface": "asphalt"
   }
@@ -65065,7 +65290,7 @@
 },
 {
   "type": "way",
-  "id": 188291624,
+  "id": 1587305886,
   "tags": {
     "highway": "primary",
     "lanes": "2",
@@ -65074,14 +65299,13 @@
     "name": "Avenida de las Instrucciones",
     "oneway": "yes",
     "ref": "6",
-    "source": "http://intgis.montevideo.gub.uy",
     "source:maxspeed": "http://monolitos.montevideo.gub.uy/resoluci.nsf/WEB/Numero/954-13",
     "surface": "asphalt"
   }
 },
 {
   "type": "way",
-  "id": 1323703248,
+  "id": 1587305887,
   "tags": {
     "highway": "primary",
     "lanes": "2",
@@ -65090,7 +65314,6 @@
     "name": "Avenida de las Instrucciones",
     "oneway": "yes",
     "ref": "6",
-    "source": "http://intgis.montevideo.gub.uy",
     "source:maxspeed": "http://monolitos.montevideo.gub.uy/resoluci.nsf/WEB/Numero/954-13",
     "surface": "asphalt"
   }
@@ -65945,7 +66168,8 @@
     "maxspeed": "75",
     "name": "Ruta 101 Capitán Juan Antonio Artigas",
     "oneway": "yes",
-    "ref": "101"
+    "ref": "101",
+    "surface": "asphalt"
   }
 },
 {
@@ -65957,7 +66181,8 @@
     "maxspeed": "75",
     "name": "Ruta 101 Capitán Juan Antonio Artigas",
     "oneway": "yes",
-    "ref": "101"
+    "ref": "101",
+    "surface": "asphalt"
   }
 },
 {
@@ -66203,6 +66428,7 @@
   "type": "way",
   "id": 164287417,
   "tags": {
+    "foot": "no",
     "highway": "trunk",
     "lanes": "2",
     "lit": "yes",
@@ -66210,6 +66436,7 @@
     "name": "Ruta Interbalnearia General Líber Seregni",
     "oneway": "yes",
     "ref": "IB",
+    "sidewalk:both": "no",
     "surface": "asphalt"
   }
 },
@@ -66241,6 +66468,7 @@
   "type": "way",
   "id": 164287417,
   "tags": {
+    "foot": "no",
     "highway": "trunk",
     "lanes": "2",
     "lit": "yes",
@@ -66248,6 +66476,7 @@
     "name": "Ruta Interbalnearia General Líber Seregni",
     "oneway": "yes",
     "ref": "IB",
+    "sidewalk:both": "no",
     "surface": "asphalt"
   }
 },
@@ -66270,7 +66499,9 @@
   "id": 1582499074,
   "tags": {
     "highway": "residential",
-    "surface": "unpaved"
+    "lane_markings": "no",
+    "sidewalk:both": "no",
+    "surface": "asphalt"
   }
 },
 {
@@ -66291,6 +66522,7 @@
     "maxspeed": "30",
     "name": "Ruta Interbalnearia General Líber Seregni",
     "oneway": "no",
+    "sidewalk:both": "no",
     "surface": "asphalt"
   }
 },
@@ -66305,6 +66537,7 @@
     "name": "Ruta Interbalnearia General Líber Seregni",
     "oneway": "yes",
     "ref": "IB",
+    "sidewalk:both": "no",
     "surface": "asphalt",
     "turn:lanes": "slight_left;through|through"
   }
@@ -66320,6 +66553,7 @@
     "name": "Ruta Interbalnearia General Líber Seregni",
     "oneway": "yes",
     "ref": "IB",
+    "sidewalk:both": "no",
     "surface": "asphalt"
   }
 },
@@ -66340,6 +66574,7 @@
     "highway": "residential",
     "maxspeed": "30",
     "name": "Ruta Interbalnearia General Líber Seregni",
+    "sidewalk:both": "no",
     "surface": "asphalt"
   }
 },
@@ -66367,6 +66602,7 @@
     "name": "Ruta Interbalnearia General Líber Seregni",
     "oneway": "yes",
     "ref": "IB",
+    "sidewalk:both": "no",
     "surface": "asphalt",
     "turn:lanes": "slight_left;through|through"
   }
@@ -66383,6 +66619,7 @@
     "oneway": "yes",
     "placement:forward": "right_of:1",
     "ref": "IB",
+    "sidewalk:both": "no",
     "surface": "asphalt",
     "turn:lanes": "through|through|right"
   }
@@ -73622,7 +73859,7 @@
   "tags": {
     "highway": "trunk",
     "lanes": "2",
-    "maxspeed": "120",
+    "maxspeed": "110",
     "motorroad": "yes",
     "name": "Autovía Nicolás Avellaneda",
     "oneway": "yes",
@@ -73637,7 +73874,7 @@
     "bicycle": "no",
     "highway": "trunk",
     "lanes": "3",
-    "maxspeed": "120",
+    "maxspeed": "110",
     "motorcycle": "no",
     "motorroad": "yes",
     "name": "Autovía Nicolás Avellaneda",
@@ -73675,7 +73912,7 @@
   "tags": {
     "highway": "trunk",
     "lanes": "2",
-    "maxspeed": "120",
+    "maxspeed": "110",
     "motorroad": "yes",
     "name": "Autovía Nicolás Avellaneda",
     "oneway": "yes",
@@ -73690,7 +73927,7 @@
     "bicycle": "no",
     "highway": "trunk",
     "lanes": "3",
-    "maxspeed": "120",
+    "maxspeed": "110",
     "motorcycle": "no",
     "motorroad": "yes",
     "name": "Autovía Nicolás Avellaneda",
@@ -73707,7 +73944,7 @@
     "bicycle": "no",
     "highway": "trunk",
     "lanes": "3",
-    "maxspeed": "120",
+    "maxspeed": "110",
     "motorcycle": "no",
     "motorroad": "yes",
     "name": "Autovía Nicolás Avellaneda",
@@ -73734,7 +73971,7 @@
     "bicycle": "no",
     "highway": "trunk",
     "lanes": "2",
-    "maxspeed": "120",
+    "maxspeed": "110",
     "motorroad": "yes",
     "name": "Autovía Nicolás Avellaneda",
     "oneway": "yes",
@@ -73750,7 +73987,7 @@
     "bicycle": "no",
     "highway": "trunk",
     "lanes": "2",
-    "maxspeed": "120",
+    "maxspeed": "110",
     "motorroad": "yes",
     "name": "Autovía Nicolás Avellaneda",
     "oneway": "yes",
@@ -73787,7 +74024,7 @@
     "bicycle": "no",
     "highway": "trunk",
     "lanes": "2",
-    "maxspeed": "120",
+    "maxspeed": "110",
     "motorroad": "yes",
     "name": "Autovía Nicolás Avellaneda",
     "oneway": "yes",
@@ -73803,7 +74040,7 @@
     "bicycle": "no",
     "highway": "trunk",
     "lanes": "2",
-    "maxspeed": "120",
+    "maxspeed": "110",
     "motorroad": "yes",
     "name": "Autovía Nicolás Avellaneda",
     "oneway": "yes",
@@ -73840,7 +74077,7 @@
   "tags": {
     "highway": "trunk",
     "lanes": "3",
-    "maxspeed": "120",
+    "maxspeed": "60",
     "motorroad": "yes",
     "name": "Autovía Nicolás Avellaneda",
     "oneway": "yes",
@@ -73851,11 +74088,11 @@
 },
 {
   "type": "way",
-  "id": 1176077590,
+  "id": 1594179762,
   "tags": {
     "highway": "trunk",
     "lanes": "2",
-    "maxspeed": "120",
+    "maxspeed": "60",
     "motorroad": "yes",
     "name": "Autovía Nicolás Avellaneda",
     "oneway": "yes",
@@ -73880,7 +74117,7 @@
   "tags": {
     "highway": "trunk",
     "lanes": "3",
-    "maxspeed": "120",
+    "maxspeed": "60",
     "motorroad": "yes",
     "name": "Autovía Nicolás Avellaneda",
     "oneway": "yes",
@@ -73891,11 +74128,11 @@
 },
 {
   "type": "way",
-  "id": 1176077590,
+  "id": 1594179762,
   "tags": {
     "highway": "trunk",
     "lanes": "2",
-    "maxspeed": "120",
+    "maxspeed": "60",
     "motorroad": "yes",
     "name": "Autovía Nicolás Avellaneda",
     "oneway": "yes",
@@ -73914,6 +74151,30 @@
     "direction": "100",
     "highway": "speed_camera",
     "maxspeed": "110"
+  }
+},
+{
+  "type": "way",
+  "id": 308819910,
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "110",
+    "motorroad": "yes",
+    "name": "Ruta Nacional 16",
+    "oneway": "yes",
+    "ref": "RN16",
+    "source": "Yahoo",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "node",
+  "id": 14424071156,
+  "lat": -27.2997105,
+  "lon": -59.1117217,
+  "tags": {
+    "highway": "speed_camera"
   }
 },
 {
@@ -74126,9 +74387,46 @@
 },
 {
   "type": "node",
+  "id": 14413571049,
+  "lat": -27.3773311,
+  "lon": -58.5089214,
+  "tags": {
+    "highway": "speed_camera"
+  }
+},
+{
+  "type": "way",
+  "id": 125567808,
+  "tags": {
+    "highway": "residential",
+    "maxspeed": "40",
+    "name": "San Martín"
+  }
+},
+{
+  "type": "way",
+  "id": 706078211,
+  "tags": {
+    "alt_name": "Ruta Nacional 12 2 de Abril de 1982",
+    "highway": "trunk",
+    "maxspeed": "80",
+    "name": "Ruta Nacional 12",
+    "ref": "RN12",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 1584152654,
+  "tags": {
+    "highway": "residential"
+  }
+},
+{
+  "type": "node",
   "id": 13634009049,
-  "lat": -27.3681945,
-  "lon": -58.4096059,
+  "lat": -27.3681458,
+  "lon": -58.4096242,
   "tags": {
     "highway": "speed_camera"
   }
@@ -74196,7 +74494,7 @@
   "id": 585280685,
   "tags": {
     "highway": "tertiary",
-    "name": "Av. 13 de Junio",
+    "name": "Avenida 13 de Junio",
     "ref": "RP89"
   }
 },
@@ -80025,7 +80323,8 @@
   "id": 263931232,
   "tags": {
     "highway": "residential",
-    "surface": "unpaved"
+    "lane_markings": "no",
+    "surface": "unhewn_cobblestone"
   }
 },
 {
@@ -80111,7 +80410,8 @@
   "id": 263931232,
   "tags": {
     "highway": "residential",
-    "surface": "unpaved"
+    "lane_markings": "no",
+    "surface": "unhewn_cobblestone"
   }
 },
 {
@@ -88387,6 +88687,7 @@
   "id": 732443039,
   "tags": {
     "highway": "trunk",
+    "maxspeed": "60",
     "maxspeed:backward": "60",
     "maxspeed:forward": "40",
     "name": "Rodovia Prefeito Genésio Pasinato",
@@ -88403,7 +88704,7 @@
   "lon": -53.5138932,
   "tags": {
     "highway": "speed_camera",
-    "maxspeed": "60"
+    "maxspeed": "40"
   }
 },
 {
@@ -88433,7 +88734,7 @@
     "highway": "trunk",
     "lanes": "1",
     "lit": "yes",
-    "maxspeed": "60",
+    "maxspeed": "40",
     "name": "Rodovia Prefeito Genésio Pasinato",
     "oneway": "yes",
     "operator": "DNIT",
@@ -88450,7 +88751,7 @@
     "highway": "trunk",
     "lanes": "1",
     "lit": "yes",
-    "maxspeed": "60",
+    "maxspeed": "40",
     "name": "Rodovia Prefeito Genésio Pasinato",
     "oneway": "yes",
     "operator": "DNIT",
@@ -88546,6 +88847,7 @@
   "lat": -26.3160092,
   "lon": -53.5490069,
   "tags": {
+    "direction": "backward",
     "highway": "speed_camera",
     "maxspeed": "60"
   }
@@ -88555,7 +88857,7 @@
   "id": 155202655,
   "tags": {
     "highway": "trunk",
-    "maxspeed": "80",
+    "maxspeed": "60",
     "name": "Rodovia Prefeito Genésio Pasinato",
     "operator": "DNIT",
     "ref": "BR-163",
