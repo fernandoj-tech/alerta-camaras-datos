@@ -4983,6 +4983,17 @@
 "rumbo": null
 },
 {
+"lat": -31.7391576,
+"lon": -60.4457758,
+"maxspeed": 80,
+"direction": "270",
+"road": "RN168 / Acceso Norte",
+"source": "osm",
+"osm_id": 14495598572,
+"notes": null,
+"rumbo": null
+},
+{
 "lat": -31.6447324,
 "lon": -60.6906217,
 "maxspeed": 60,
@@ -12194,7 +12205,7 @@
 "direction": "55",
 "road": "Caramurú",
 "source": "osm",
-"osm_id": 14352115319,
+"osm_id": 10187103368,
 "notes": null,
 "rumbo": null
 },
@@ -12217,17 +12228,6 @@
 "road": "Avenida Italia",
 "source": "osm",
 "osm_id": 10187103367,
-"notes": null,
-"rumbo": null
-},
-{
-"lat": -34.8834666,
-"lon": -56.0902321,
-"maxspeed": 75,
-"direction": null,
-"road": "Avenida Italia",
-"source": "osm",
-"osm_id": 10187103368,
 "notes": null,
 "rumbo": null
 },
@@ -13009,6 +13009,28 @@
 "road": "IB / Ruta Interbalnearia General Líber Seregni",
 "source": "osm",
 "osm_id": 12528963334,
+"notes": null,
+"rumbo": null
+},
+{
+"lat": -34.6932624,
+"lon": -55.8576315,
+"maxspeed": 90,
+"direction": null,
+"road": "8 / Ruta 8 Brigadier General Juan Antonio Lavalleja",
+"source": "osm",
+"osm_id": 14496811052,
+"notes": null,
+"rumbo": null
+},
+{
+"lat": -34.6932548,
+"lon": -55.855475,
+"maxspeed": 90,
+"direction": null,
+"road": "8 / Ruta 8 Brigadier General Juan Antonio Lavalleja",
+"source": "osm",
+"osm_id": 14496811051,
 "notes": null,
 "rumbo": null
 },
@@ -15657,7 +15679,7 @@
 "lon": -54.7290843,
 "maxspeed": 50,
 "direction": "100",
-"road": "BR-392;ERS-165",
+"road": "BR-392",
 "source": "osm",
 "osm_id": 13427093609,
 "notes": null,
@@ -15668,7 +15690,7 @@
 "lon": -54.728779,
 "maxspeed": 50,
 "direction": null,
-"road": "BR-392;ERS-165",
+"road": "BR-392",
 "source": "osm",
 "osm_id": 13427084858,
 "notes": null,
@@ -18392,10 +18414,21 @@
 "rumbo": null
 },
 {
+"lat": -25.4753579,
+"lon": -53.5883064,
+"maxspeed": 60,
+"direction": "both",
+"road": "BR-163 / Rodovia Pedro Gurgacz",
+"source": "osm",
+"osm_id": 2616623796,
+"notes": null,
+"rumbo": null
+},
+{
 "lat": -25.2239976,
 "lon": -53.5925478,
 "maxspeed": 60,
-"direction": null,
+"direction": "forward",
 "road": "BR-163 / Rodovia Pedro Gurgacz",
 "source": "osm",
 "osm_id": 2616514387,

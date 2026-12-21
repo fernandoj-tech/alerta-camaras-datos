@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-15T04:12:19Z",
+    "timestamp_osm_base": "2026-12-21T17:21:50Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -20518,7 +20518,9 @@
   "id": 772435109,
   "tags": {
     "bicycle": "use_sidepath",
-    "check_date": "2021-09-09",
+    "check_date": "2026-12-17",
+    "check_date:smoothness": "2026-12-17",
+    "check_date:surface": "2026-12-17",
     "foot": "use_sidepath",
     "highway": "secondary",
     "horse": "no",
@@ -20530,6 +20532,7 @@
     "oneway": "yes",
     "short_name": "Calasanz",
     "sidewalk": "separate",
+    "smoothness": "excellent",
     "source:maxspeed": "sign",
     "surface": "concrete",
     "turn:lanes": "left;through|through;right"
@@ -20540,7 +20543,9 @@
   "id": 772435113,
   "tags": {
     "bicycle": "use_sidepath",
-    "check_date": "2021-09-09",
+    "check_date": "2026-12-17",
+    "check_date:smoothness": "2026-12-17",
+    "check_date:surface": "2026-12-17",
     "foot": "use_sidepath",
     "highway": "secondary",
     "horse": "no",
@@ -20552,6 +20557,7 @@
     "oneway": "yes",
     "short_name": "Calasanz",
     "sidewalk": "separate",
+    "smoothness": "excellent",
     "source:maxspeed": "sign",
     "surface": "concrete",
     "turn:lanes": "left;through|through"
@@ -26881,6 +26887,41 @@
     "oneway": "yes",
     "ref": "RP11",
     "surface": "asphalt"
+  }
+},
+{
+  "type": "node",
+  "id": 14495598572,
+  "lat": -31.7391576,
+  "lon": -60.4457758,
+  "tags": {
+    "direction": "270",
+    "highway": "speed_camera",
+    "maxspeed": "80"
+  }
+},
+{
+  "type": "way",
+  "id": 193165124,
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "110",
+    "name": "Acceso Norte",
+    "oneway": "yes",
+    "ref": "RN168"
+  }
+},
+{
+  "type": "way",
+  "id": 677292157,
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "110",
+    "name": "Acceso Norte",
+    "oneway": "yes",
+    "ref": "RN168"
   }
 },
 {
@@ -54520,6 +54561,7 @@
     "maxspeed": "60",
     "name": "Avenida Parque Roberto Goyeneche",
     "oneway": "yes",
+    "parking:both": "no",
     "sidewalk": "no",
     "surface": "asphalt",
     "turn:lanes": "through|through|through"
@@ -54536,6 +54578,7 @@
     "maxspeed": "60",
     "name": "Avenida Parque Roberto Goyeneche",
     "oneway": "yes",
+    "parking:both": "no",
     "sidewalk": "no",
     "surface": "asphalt",
     "turn:lanes": "through|through|through"
@@ -54565,6 +54608,9 @@
     "maxspeed": "40",
     "name": "Arias",
     "oneway": "yes",
+    "parking:left": "no",
+    "parking:right": "lane",
+    "parking:right:orientation": "parallel",
     "sidewalk": "both",
     "surface": "asphalt"
   }
@@ -54578,6 +54624,7 @@
     "maxspeed": "40",
     "name": "Arias",
     "oneway": "yes",
+    "parking:both": "no",
     "sidewalk": "both",
     "surface": "concrete"
   }
@@ -54591,6 +54638,7 @@
     "maxspeed": "40",
     "name": "Arias",
     "oneway": "yes",
+    "parking:both": "no",
     "sidewalk": "both",
     "surface": "concrete"
   }
@@ -54620,6 +54668,9 @@
     "maxspeed": "40",
     "name": "Donado",
     "oneway": "yes",
+    "parking:left": "no",
+    "parking:right": "lane",
+    "parking:right:orientation": "parallel",
     "sidewalk": "right",
     "surface": "asphalt",
     "turn:lanes": "through|through|through;right"
@@ -54651,6 +54702,9 @@
     "maxspeed": "40",
     "name": "Donado",
     "oneway": "yes",
+    "parking:left": "no",
+    "parking:right": "lane",
+    "parking:right:orientation": "parallel",
     "sidewalk": "right",
     "surface": "asphalt",
     "turn:lanes": "left;through|through|through"
@@ -54691,6 +54745,7 @@
     "maxspeed": "60",
     "name": "Avenida Parque Roberto Goyeneche",
     "oneway": "yes",
+    "parking:both": "no",
     "sidewalk": "no",
     "surface": "asphalt",
     "turn:lanes": "through|through|through"
@@ -54740,6 +54795,7 @@
     "name": "Avenida Parque Roberto Goyeneche",
     "name:etymology:wikidata": "Q558709",
     "oneway": "yes",
+    "parking:both": "no",
     "sidewalk": "no",
     "surface": "asphalt",
     "turn:lanes": "through|through|through"
@@ -62689,7 +62745,7 @@
 },
 {
   "type": "node",
-  "id": 14352115319,
+  "id": 10187103368,
   "lat": -34.8927157,
   "lon": -56.0864898,
   "tags": {
@@ -62919,68 +62975,6 @@
     "mvdgis:cod_nombre": "3564",
     "name": "Avenida Italia",
     "oneway": "yes",
-    "source": "http://intgis.montevideo.gub.uy",
-    "source:maxspeed": "http://monolitos.montevideo.gub.uy/resoluci.nsf/WEB/Numero/954-13",
-    "surface": "asphalt"
-  }
-},
-{
-  "type": "node",
-  "id": 10187103368,
-  "lat": -34.8834666,
-  "lon": -56.0902321,
-  "tags": {
-    "highway": "speed_camera",
-    "maxspeed": "75"
-  }
-},
-{
-  "type": "way",
-  "id": 156742940,
-  "tags": {
-    "foot": "no",
-    "highway": "primary",
-    "lanes": "2",
-    "lit": "yes",
-    "maxspeed": "75",
-    "mvdgis:cod_nombre": "3564",
-    "name": "Avenida Italia",
-    "oneway": "yes",
-    "shoulder": "no",
-    "sidewalk": "separate",
-    "source": "http://intgis.montevideo.gub.uy",
-    "source:maxspeed": "http://monolitos.montevideo.gub.uy/resoluci.nsf/WEB/Numero/954-13",
-    "surface": "concrete"
-  }
-},
-{
-  "type": "way",
-  "id": 454394806,
-  "tags": {
-    "highway": "primary",
-    "lanes": "2",
-    "lit": "yes",
-    "maxspeed": "75",
-    "mvdgis:cod_nombre": "3564",
-    "name": "Avenida Italia",
-    "oneway": "yes",
-    "shoulder": "no",
-    "sidewalk": "separate",
-    "source": "http://intgis.montevideo.gub.uy",
-    "source:maxspeed": "http://monolitos.montevideo.gub.uy/resoluci.nsf/WEB/Numero/954-13",
-    "surface": "concrete"
-  }
-},
-{
-  "type": "way",
-  "id": 559520622,
-  "tags": {
-    "cycleway:both": "shared_lane",
-    "highway": "residential",
-    "maxspeed": "30",
-    "mvdgis:cod_nombre": "3564",
-    "name": "Avenida Italia",
-    "sidewalk": "separate",
     "source": "http://intgis.montevideo.gub.uy",
     "source:maxspeed": "http://monolitos.montevideo.gub.uy/resoluci.nsf/WEB/Numero/954-13",
     "surface": "asphalt"
@@ -66752,6 +66746,104 @@
     "name": "Ruta Interbalnearia General Líber Seregni",
     "oneway": "yes",
     "ref": "IB",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "node",
+  "id": 14496811052,
+  "lat": -34.6932624,
+  "lon": -55.8576315,
+  "tags": {
+    "highway": "speed_camera",
+    "maxspeed": "90"
+  }
+},
+{
+  "type": "way",
+  "id": 438531272,
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "45",
+    "name": "Ruta 8 Brigadier General Juan Antonio Lavalleja",
+    "oneway": "yes",
+    "ref": "8",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 438531273,
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "90",
+    "name": "Ruta 8 Brigadier General Juan Antonio Lavalleja",
+    "oneway": "yes",
+    "ref": "8",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 663200037,
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "45",
+    "name": "Ruta 8 Brigadier General Juan Antonio Lavalleja",
+    "oneway": "yes",
+    "ref": "8",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 663200038,
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "90",
+    "name": "Ruta 8 Brigadier General Juan Antonio Lavalleja",
+    "oneway": "yes",
+    "ref": "8",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "node",
+  "id": 14496811051,
+  "lat": -34.6932548,
+  "lon": -55.8554750,
+  "tags": {
+    "highway": "speed_camera",
+    "maxspeed": "90"
+  }
+},
+{
+  "type": "way",
+  "id": 438531272,
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "45",
+    "name": "Ruta 8 Brigadier General Juan Antonio Lavalleja",
+    "oneway": "yes",
+    "ref": "8",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 663200037,
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "maxspeed": "45",
+    "name": "Ruta 8 Brigadier General Juan Antonio Lavalleja",
+    "oneway": "yes",
+    "ref": "8",
     "surface": "asphalt"
   }
 },
@@ -76676,7 +76768,7 @@
   "tags": {
     "highway": "trunk",
     "maxspeed": "50",
-    "ref": "BR-392;ERS-165",
+    "ref": "BR-392",
     "source": "IBGE",
     "surface": "paved"
   }
@@ -76688,7 +76780,7 @@
     "highway": "trunk",
     "maxspeed": "50",
     "oneway": "yes",
-    "ref": "BR-392;ERS-165",
+    "ref": "BR-392",
     "source": "IBGE",
     "surface": "paved"
   }
@@ -76700,7 +76792,7 @@
     "highway": "trunk",
     "maxspeed": "60",
     "oneway": "yes",
-    "ref": "BR-392;ERS-165",
+    "ref": "BR-392",
     "surface": "asphalt"
   }
 },
@@ -76720,7 +76812,7 @@
   "tags": {
     "highway": "trunk",
     "maxspeed": "50",
-    "ref": "BR-392;ERS-165",
+    "ref": "BR-392",
     "source": "IBGE",
     "surface": "paved"
   }
@@ -76732,7 +76824,7 @@
     "highway": "trunk",
     "maxspeed": "50",
     "oneway": "yes",
-    "ref": "BR-392;ERS-165",
+    "ref": "BR-392",
     "source": "IBGE",
     "surface": "paved"
   }
@@ -76744,7 +76836,7 @@
     "highway": "trunk",
     "maxspeed": "60",
     "oneway": "yes",
-    "ref": "BR-392;ERS-165",
+    "ref": "BR-392",
     "surface": "asphalt"
   }
 },
@@ -88943,10 +89035,35 @@
 },
 {
   "type": "node",
+  "id": 2616623796,
+  "lat": -25.4753579,
+  "lon": -53.5883064,
+  "tags": {
+    "direction": "both",
+    "highway": "speed_camera",
+    "maxspeed": "60"
+  }
+},
+{
+  "type": "way",
+  "id": 257569978,
+  "tags": {
+    "highway": "trunk",
+    "maxspeed": "60",
+    "name": "Rodovia Pedro Gurgacz",
+    "old_ref": "PRT-163",
+    "ref": "BR-163",
+    "source:name": "Lei nº 15.084 de 02/01/2025",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "node",
   "id": 2616514387,
   "lat": -25.2239976,
   "lon": -53.5925478,
   "tags": {
+    "direction": "forward",
     "highway": "speed_camera",
     "maxspeed": "60"
   }
@@ -88956,7 +89073,7 @@
   "id": 729667725,
   "tags": {
     "highway": "motorway",
-    "maxspeed": "110",
+    "maxspeed": "80",
     "name": "Rodovia Pedro Gurgacz",
     "oneway": "yes",
     "operator": "DNIT",
@@ -88968,10 +89085,10 @@
 },
 {
   "type": "way",
-  "id": 758174942,
+  "id": 1594777086,
   "tags": {
     "highway": "motorway",
-    "maxspeed": "110",
+    "maxspeed": "60",
     "name": "Rodovia Pedro Gurgacz",
     "old_ref": "PRT-163",
     "oneway": "yes",
@@ -89544,7 +89661,7 @@
   "tags": {
     "highway": "motorway",
     "lanes": "2",
-    "maxspeed": "110",
+    "maxspeed": "80",
     "oneway": "yes",
     "operator": "Ecocataratas",
     "owner": "Patrimônio da União",
@@ -89584,7 +89701,7 @@
   "tags": {
     "highway": "motorway",
     "lanes": "2",
-    "maxspeed": "110",
+    "maxspeed": "80",
     "oneway": "yes",
     "operator": "Ecocataratas",
     "owner": "Patrimônio da União",
@@ -89609,7 +89726,7 @@
   "tags": {
     "highway": "motorway",
     "lanes": "2",
-    "maxspeed": "110",
+    "maxspeed": "80",
     "oneway": "yes",
     "operator": "Ecocataratas",
     "owner": "Patrimônio da União",
@@ -89634,7 +89751,7 @@
   "tags": {
     "highway": "motorway",
     "lanes": "1",
-    "maxspeed": "110",
+    "maxspeed": "80",
     "oneway": "yes",
     "operator": "Ecocataratas",
     "owner": "Patrimônio da União",
@@ -89687,7 +89804,7 @@
   "tags": {
     "highway": "motorway",
     "lanes": "2",
-    "maxspeed": "110",
+    "maxspeed": "80",
     "oneway": "yes",
     "operator": "Ecocataratas",
     "owner": "Patrimônio da União",
